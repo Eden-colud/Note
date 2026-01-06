@@ -182,7 +182,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,7 +197,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9937945169d24f0",
+  "active": "2c834681b963969d",
   "lastOpenFiles": [
     "歡迎.md",
     "物件導向.md",

@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/解題思想/Untitled.md",
+                "file": "Java/解題思想/陣列(數組).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "陣列(數組)"
             }
           }
         ],
@@ -228,7 +228,8 @@
   "active": "c77d3a90081cd7fe",
   "lastOpenFiles": [
     "Java/解題思想/循環應用.md",
-    "Java/解題思想/Untitled.md",
+    "Java/解題思想/陣列(數組).md",
+    "Untitled.md",
     "Java/語法細節/switch.md",
     "Java/語法細節/算術運算符.md",
     "Java/語法細節/作用域.md",

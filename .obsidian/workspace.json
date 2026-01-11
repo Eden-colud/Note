@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/語法細節/常用API/包裝類.md",
+                "file": "Java/解題思想/day05-陣列(數組).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "包裝類"
+              "title": "day05-陣列(數組)"
             }
           },
           {
@@ -225,26 +225,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "81b9251554eb4ecd",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
-    "Java/語法細節/常用API/鍵盤錄入.md",
-    "Java/語法細節/常用API/包裝類.md",
+    "Java/解題思想/day07-綜合練習.md",
+    "Java/解題思想/day05-陣列(數組).md",
+    "Java/解題思想/day04-循環應用.md",
+    "Java/解題思想/Untitled.md",
+    "Java/lambda表達式應用.md",
+    "Java/其他.md",
     "Java/語法細節/常用API/BigDecima.md",
     "Java/語法細節/常用API/BigInteger.md",
-    "Base/使用指南.md",
-    "Java/語法細節/常用API/時間.md",
+    "Java/語法細節/常用API/包裝類.md",
     "Java/語法細節/day04-switch.md",
     "Java/語法細節/day03-算術運算符.md",
-    "Java/解題思想/day04-循環應用.md",
-    "Java/lambda表達式應用.md",
+    "Java/語法細節/常用API/時間.md",
+    "Java/語法細節/常用API/鍵盤錄入.md",
+    "Base/使用指南.md",
     "Java/lambda表達式應用",
     "Java/語法細節/常用API",
-    "Java/解題思想/day05-陣列(數組).md",
-    "Java/其他.md",
     "Java/語法細節/作用域.md",
     "可以考慮抽取的代碼.md",
     "Java/解題思想/API.md",
-    "Java/解題思想/day07-綜合.md",
     "Java/解題思想/Untitled",
     "Java/解題思想/判斷一個數字是否是回文數字.md",
     "Java/解題思想",

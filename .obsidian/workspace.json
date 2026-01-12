@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/集合/底層原理/ArrayList.md",
+                "file": "Java/Java 基礎開發全景地圖.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ArrayList"
+              "title": "Java 基礎開發全景地圖"
+            }
+          },
+          {
+            "id": "df492502863560d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Java/進度.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "進度"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,24 +197,28 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8c14b529cfdbc91e",
+  "active": "df492502863560d6",
   "lastOpenFiles": [
-    "Java/核心概念(Concepts)/匿名內部類(innerclass).md",
-    "Java/核心概念(Concepts)/物件導向(oop).md",
-    "Java/核心概念(Concepts)/集合/遍歷.md",
-    "Java/核心概念(Concepts)/集合/底層原理/ArrayList.md",
-    "Java/核心概念(Concepts)/集合/底層原理",
-    "Java/核心概念(Concepts)/集合",
-    "Java/核心概念(Concepts)/集合.md",
-    "Java/核心概念(Concepts)/靜態(static)/細節.md",
-    "Java/核心概念(Concepts)/靜態(static)/特點.md",
-    "Java/核心概念(Concepts)/靜態(static)/工具類.md",
-    "Java/核心概念(Concepts)/集合/集合.md",
-    "Java/核心概念(Concepts)/集合",
-    "Java/可以考慮抽取的代碼.md",
+    "Java/核心概念(Concepts)/物件導向(oop)/小結.md",
     "Java/Java 基礎開發全景地圖.md",
+    "Java/進度.md",
+    "Java/核心概念(Concepts)/物件導向(oop)",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/ArrayList.md",
+    "從obsidian搭橋到github.md",
+    "Java/核心概念(Concepts)/集合(vessel)/遍歷.md",
+    "Base/使用指南.md",
+    "Java/核心概念(Concepts)/物件導向(oop)/靜態(static)/細節.md",
+    "Java/核心概念(Concepts)/物件導向(oop)/靜態(static)/特點.md",
+    "Java/核心概念(Concepts)/物件導向(oop)/靜態(static)/工具類.md",
+    "Java/核心概念(Concepts)/物件導向(oop)/匿名內部類(innerclass).md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理",
+    "Java/核心概念(Concepts)/集合(vessel)",
+    "Java/核心概念(Concepts)/集合.md",
+    "Java/核心概念(Concepts)/集合/集合.md",
+    "Java/核心概念(Concepts)/集合(vessel)",
+    "Java/可以考慮抽取的代碼.md",
     "Java/核心概念(Concepts)",
-    "Java/核心概念(Concepts)/靜態(static)",
+    "Java/核心概念(Concepts)/物件導向(oop)/靜態(static)",
     "static.md",
     "Java/JAVA火葬場.md",
     "Java/lambda表達式應用.md",
@@ -212,14 +231,9 @@
     "Java/解題思想/day07-綜合練習.md",
     "Java/解題思想/day05-陣列(數組).md",
     "Java/語法細節/day04-switch.md",
-    "Java/語法細節/常用API/時間.md",
-    "Java/語法細節/常用API/包裝類.md",
-    "Java/解題思想/Untitled.md",
-    "Java/語法細節/常用API/BigDecima.md",
     "Java/lambda表達式應用",
     "Java/語法細節/常用API",
     "Java/解題思想/Untitled",
-    "Java/解題思想",
     "Untitled.canvas"
   ]
 }

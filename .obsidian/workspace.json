@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/集合(vessel)/底層原理/HashSet.md",
+                "file": "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set/TreeSet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HashSet"
+              "title": "TreeSet"
             }
           }
         ],
@@ -199,9 +199,15 @@
   },
   "active": "df492502863560d6",
   "lastOpenFiles": [
-    "Java/核心概念(Concepts)/集合(vessel)/底層原理/ArrayList.md",
-    "Java/核心概念(Concepts)/集合(vessel)/底層原理/HashSet.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set/HashSet.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set/TreeSet.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set/LinkedHashSet.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/List/LinkedList.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/Map",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/List",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/哈希值.md",
+    "Java/核心概念(Concepts)/集合(vessel)/底層原理/List/ArrayList.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/迭代器(iterator).md",
     "Java/核心概念(Concepts)/資料結構/二分樹.md",
     "Java/進度.md",
@@ -209,7 +215,6 @@
     "Java/核心概念(Concepts)/資料結構/紅黑樹.md",
     "Java/核心概念(Concepts)/集合(vessel)/資料結構/Untitled.md",
     "Java/核心概念(Concepts)/資料結構",
-    "Java/核心概念(Concepts)/集合(vessel)/底層原理/LinkedList.md",
     "Java/核心概念(Concepts)/方法重寫.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/hashCode.md",
     "hashCode.md",
@@ -230,11 +235,6 @@
     "Java/核心概念(Concepts)/集合(vessel)",
     "Java/核心概念(Concepts)",
     "Java/核心概念(Concepts)/物件導向(oop)/靜態(static)",
-    "static.md",
-    "Java/JAVA火葬場.md",
-    "file_list.txt",
-    "Java/lambda表達式應用",
-    "Java/語法細節/常用API",
     "Untitled.canvas"
   ]
 }

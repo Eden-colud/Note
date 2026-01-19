@@ -13,4 +13,9 @@
 遍歷時會從數組的0索引開始，中間若遇到鏈結，就從上到下遍歷，所以存取順序不一
 而一個索引可能是一整條鏈結，所以取消索引機制
 
+既然哈希表底層有紅黑樹，需不需要指定排序規則?
+不需要，在HashMap中，比較規則是哈希值的大小
+
+*Set的底層就是Map*
+
 https://www.bilibili.com/video/BV17F411T7Ao?spm_id_from=333.788.videopod.episodes&vd_source=c0c11fbb5116c75e9f118daaa24dccff&p=197

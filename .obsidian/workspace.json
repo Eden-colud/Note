@@ -107,7 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 296.5
+    "width": 200
   },
   "right": {
     "id": "fbab07264c48c7eb",
@@ -212,7 +212,7 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "a43c424c200856ff",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
     "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",

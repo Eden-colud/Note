@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
+                "file": "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "多線程的實現方式"
+              "title": "概念"
             }
           }
         ],
@@ -214,8 +214,8 @@
   },
   "active": "a43c424c200856ff",
   "lastOpenFiles": [
-    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹.md",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹的旋轉.md",
     "進度.md",

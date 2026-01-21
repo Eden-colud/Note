@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/多線程(multithreading)/方法細節.md",
+                "file": "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "方法細節"
+              "title": "守護線程"
             }
           }
         ],
@@ -214,9 +214,11 @@
   },
   "active": "a43c424c200856ff",
   "lastOpenFiles": [
+    "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/方法細節.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Pasted image 20260120175901.png",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹.md",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹的旋轉.md",
@@ -245,8 +247,6 @@
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set、Map/Hash.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set、Map/LinkedHash.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Map/未命名.md",
-    "Java/核心概念(Concepts)/集合(vessel)/底層原理/迭代器(iterator).md",
-    "計概筆記測試.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Map",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set、Map",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/List",

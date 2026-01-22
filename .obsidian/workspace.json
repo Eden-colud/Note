@@ -48,9 +48,21 @@
               "icon": "lucide-file",
               "title": "守護線程"
             }
+          },
+          {
+            "id": "cbd95cfc67d1fb93",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.5"
+              },
+              "icon": "lucide-book-up",
+              "title": "發行記錄 1.11.5"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -212,7 +224,7 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "a43c424c200856ff",
+  "active": "cbd95cfc67d1fb93",
   "lastOpenFiles": [
     "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",

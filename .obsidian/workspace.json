@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/多線程(multithreading)/未命名.md",
+                "file": "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "同步代碼塊"
             }
           }
         ],
@@ -229,7 +229,7 @@
   "active": "cbd95cfc67d1fb93",
   "lastOpenFiles": [
     "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/未命名.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",

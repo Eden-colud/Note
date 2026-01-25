@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
+                "file": "Java/核心概念(Concepts)/多線程(multithreading)/鎖(lock).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "同步代碼塊"
+              "title": "鎖(lock)"
             }
           }
         ],
@@ -228,16 +228,17 @@
   },
   "active": "cbd95cfc67d1fb93",
   "lastOpenFiles": [
-    "Java/核心概念(Concepts)/多線程(multithreading)/同步方法.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/鎖(lock).md",
     "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/方法細節.md",
-    "靜態.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Pasted image 20260120175901.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/同步方法.md",
+    "靜態.md",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹.md",
     "Java/核心概念(Concepts)/數據結構/平衡二分樹的旋轉.md",
     "進度.md",
@@ -260,7 +261,6 @@
     "Java/核心概念(Concepts)/其他/IDEA源碼細節.md",
     "Java/IDEA源碼成員.png",
     "Java/核心概念(Concepts)/資料結構/紅黑樹.md",
-    "Java/核心概念(Concepts)/資料結構/二分樹.md",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Map",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/Set、Map",
     "Java/核心概念(Concepts)/集合(vessel)/底層原理/List",

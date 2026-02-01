@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "github插件搭建.md",
+                "file": "Java/核心概念(Concepts)/多線程(multithreading)/線程池.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "github插件搭建"
+              "title": "線程池"
             }
           }
         ],
@@ -212,8 +212,19 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "a43c424c200856ff",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
+    "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/生產者和消費者(等待喚醒機制).md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/阻塞隊列.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/線程池.md",
+    "github插件搭建.md",
     "進度.md",
     "Java/Java 基礎開發全景地圖.md",
     "Java/攻略順位.md",
@@ -222,16 +233,6 @@
     "Java/異常紀錄",
     "Java/核心概念(Concepts)/多線程(multithreading)/Thread類方法細節.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/鎖(lock).md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/阻塞隊列.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/守護線程.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/生產者和消費者(等待喚醒機制).md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",
-    "github插件搭建.md",
     "Java/可以考慮抽取的代碼.md",
     "Java/核心概念(Concepts)/其他/IDEA源碼細節.md",
     "Java/核心概念(Concepts)/其他/IDEA源碼成員.png",
@@ -241,8 +242,6 @@
     "Java/核心概念(Concepts)/多線程(multithreading) 1/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading) 1/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading) 1/守護線程.md",
-    "Java/核心概念(Concepts)/多線程(multithreading) 1/同步代碼塊.md",
-    "Java/核心概念(Concepts)/多線程(multithreading) 1/出讓線程、插入線程.md",
     "Java/核心概念(Concepts)/多線程(multithreading) 1",
     "Pasted image 20260120175901.png",
     "Java/核心概念(Concepts)/多線程(multithreading)",

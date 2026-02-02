@@ -13,6 +13,8 @@
 5.內部類可以直接訪問外部類的成員,包括私有
 外部類要訪問內部類的成員,必須創建對象
 
+6.內部類是一個單獨的個體，但需要依賴外部類而存在，如汽車的引擎。
+
 *其可簡化為lambda表達式*
 
 https://www.bilibili.com/video/BV17F411T7Ao?spm_id_from=333.788.videopod.episodes&vd_source=c0c11fbb5116c75e9f118daaa24dccff&p=143

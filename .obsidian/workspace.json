@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "IP"
             }
+          },
+          {
+            "id": "4d415d1cc9db4cc4",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "發行記錄 1.11.7"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +210,7 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "df492502863560d6",
+  "active": "4d415d1cc9db4cc4",
   "lastOpenFiles": [
     "Java/核心概念(Concepts)/電腦網路/概念.md",
     "Java/核心概念(Concepts)/電腦網路/IP.md",

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
+                "file": "Java/異常紀錄/端口佔用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "多線程的實現方式"
+              "title": "端口佔用"
             }
           }
         ],
@@ -68,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "實現",
+                "query": "異常",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -201,11 +201,11 @@
   },
   "active": "df492502863560d6",
   "lastOpenFiles": [
+    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/Thread類方法細節.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/自定義線程池.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/生產者和消費者(等待喚醒機制).md",
     "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",

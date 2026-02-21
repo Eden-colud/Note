@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/異常紀錄/端口佔用.md",
+                "file": "Java/核心概念(Concepts)/電腦網路/BS架構.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "端口佔用"
+              "title": "BS架構"
             }
           }
         ],
@@ -68,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "異常",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -89,8 +89,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -201,18 +200,20 @@
   },
   "active": "df492502863560d6",
   "lastOpenFiles": [
+    "Java/核心概念(Concepts)/電腦網路/BS架構.md",
+    "Java/異常紀錄/Address already in use bind.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/自定義線程池.md",
+    "Java/核心概念(Concepts)/多線程(multithreading)/線程池.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/搶佔式調度.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/Thread類方法細節.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/概念.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/自定義線程池.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/同步代碼塊.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/生產者和消費者(等待喚醒機制).md",
     "Java/核心概念(Concepts)/多線程(multithreading)/出讓線程、插入線程.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/鎖(lock).md",
     "Java/核心概念(Concepts)/多線程(multithreading)/線程池的大小.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
-    "Java/異常紀錄/端口佔用.md",
     "Java/核心概念(Concepts)/電腦網路/三次握手與四次揮手.md",
     "Java/核心概念(Concepts)/電腦網路/組播與廣播.md",
     "Java/核心概念(Concepts)/電腦網路/協議.md",
@@ -226,9 +227,7 @@
     "進度.md",
     "Java/核心概念(Concepts)/樹狀資料結構/平衡二分樹的旋轉.md",
     "Java/核心概念(Concepts)/樹狀資料結構/平衡二分樹.md",
-    "Java/核心概念(Concepts)/數據結構/未命名.md",
     "Java/核心概念(Concepts)/電腦網路",
-    "github插件搭建.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",
     "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571732060388.png",
     "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571655104091.png",

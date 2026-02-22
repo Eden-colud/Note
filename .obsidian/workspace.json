@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/核心概念(Concepts)/其他/方法重寫.md",
+                "file": "Java/異常紀錄/Address already in use bind.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "方法重寫"
+              "title": "Address already in use bind"
             }
           }
         ],
@@ -200,6 +200,7 @@
   },
   "active": "df492502863560d6",
   "lastOpenFiles": [
+    "Java/核心概念(Concepts)/其他/方法重寫.md",
     "Java/核心概念(Concepts)/其他/IDEA源碼成員.png",
     "Java/核心概念(Concepts)/其他/IDEA源碼細節.md",
     "Java/核心概念(Concepts)/電腦網路/協議.md",

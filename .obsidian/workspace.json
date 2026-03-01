@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "動態代理"
             }
+          },
+          {
+            "id": "a233dca3cb0de8d3",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.12.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "發行記錄 1.12.4"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -74,7 +87,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -183,14 +197,14 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "8c14b529cfdbc91e",
+  "active": "7e7a5768a53beab1",
   "lastOpenFiles": [
-    "Java/反射方法命名規律.md",
+    "Java/核心概念(Concepts)/配置文件(properties).md",
     "Java/核心概念(Concepts)/動態代理.md",
+    "Java/反射方法命名規律.md",
     "Java/Java 基礎開發全景地圖.md",
     "Java/異常紀錄/送禮物.md",
     "Java/異常紀錄/系統找不到指定的路徑.md",
-    "Java/核心概念(Concepts)/配置文件(properties).md",
     "Java/複習順位.md",
     "Java/資料站點.md",
     "Java/程序命名.md",

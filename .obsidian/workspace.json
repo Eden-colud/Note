@@ -198,8 +198,9 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "a233dca3cb0de8d3",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
+    "未命名",
     "Java/異常紀錄/端口佔用.md",
     "Java/異常紀錄/系統找不到指定的路徑.md",
     "Java/反射方法命名規律.md",
@@ -226,7 +227,6 @@
     "Java/核心概念(Concepts)/電腦網路/接收瀏覽器訊息.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/自定義線程池.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/線程池.md",
-    "Java/核心概念(Concepts)/多線程(multithreading)/多線程的實現方式.md",
     "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
     "Java/核心概念(Concepts)/電腦網路",
     "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",

@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考古題簡單分析/114-2.md",
+                "file": "考古題簡單分析/114-3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "114-2"
+              "title": "114-3"
             }
           }
         ],
@@ -212,10 +212,11 @@
       "flashcards-obsidian:Generate flashcards": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "38e31f7c2c2f4323",
   "lastOpenFiles": [
-    "考古題簡單分析/114-1.md",
     "考古題簡單分析/114-2.md",
+    "考古題簡單分析/114-3.md",
+    "考古題簡單分析/114-1.md",
     "Java/核心概念(Concepts)/動態代理.md",
     "Java/資料站點.md",
     "Java/程序命名.md",

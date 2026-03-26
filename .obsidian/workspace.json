@@ -25,12 +25,14 @@
             "id": "04c326e2d3e5d7f6",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.12.7"
+                "file": "考古題簡單分析/114/a08.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "發行記錄 1.12.7"
+              "icon": "lucide-file",
+              "title": "a08"
             }
           }
         ],
@@ -198,6 +200,7 @@
   },
   "active": "04c326e2d3e5d7f6",
   "lastOpenFiles": [
+    "考古題簡單分析/114/a08.md",
     "考古題簡單分析/114/a06.md",
     "考古題簡單分析/114/a07.md",
     "考古題簡單分析/114/a05.md",
@@ -227,7 +230,6 @@
     "Java/反射方法命名規律.md",
     "Java/核心概念(Concepts)/配置文件(properties).md",
     "Java/異常紀錄/送禮物.md",
-    "Java/異常紀錄/搶紅包.md",
     "Java/核心概念(Concepts)/IDEA源碼成員.png",
     "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
     "Java/核心概念(Concepts)/電腦網路",

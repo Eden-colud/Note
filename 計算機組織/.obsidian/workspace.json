@@ -11,10 +11,14 @@
             "id": "eef5337f9a3b8b48",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "待整理.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新分頁"
+              "title": "待整理"
             }
           }
         ]
@@ -177,5 +181,12 @@
     }
   },
   "active": "eef5337f9a3b8b48",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "C語言細節.md",
+    "待整理.md",
+    "基礎概念/載入順序(大端與小端).md",
+    "基礎概念/機殼內部.md",
+    "基礎概念/計算機種類.md",
+    "基礎概念/功耗.md"
+  ]
 }

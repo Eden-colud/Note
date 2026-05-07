@@ -11,14 +11,10 @@
             "id": "424e50423ace3ee4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "計算機組織/基礎概念/待整理.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "待整理"
+              "title": "新分頁"
             }
           }
         ]
@@ -181,7 +177,7 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "424e50423ace3ee4",
   "lastOpenFiles": [
     "計算機組織/基礎概念/待整理.md",
     "計算機組織/基礎概念/組合語言/數值.md",

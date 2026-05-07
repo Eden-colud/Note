@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "攻略順位.md",
+                "file": "核心概念(Concepts)/物件導向(oop)/小結.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "攻略順位"
+              "title": "小結"
             }
           }
         ]
@@ -183,8 +183,18 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "26c48c48c43268a8",
+  "active": "65c6c5ef504c0968",
   "lastOpenFiles": [
+    "核心概念(Concepts)/集合(vessel)/底層原理/List/LinkedList.md",
+    "核心概念(Concepts)/集合(vessel)/底層原理/List/ArrayList.md",
+    "核心概念(Concepts)/物件導向(oop)/匿名內部類(innerclass).md",
+    "核心概念(Concepts)/物件導向(oop)/小結.md",
+    "反射方法命名規律.md",
+    "異常紀錄/端口佔用.md",
+    "異常紀錄/搶紅包.md",
+    "異常紀錄/聊天室.md",
+    "異常紀錄/送禮物.md",
+    "異常紀錄/系統找不到指定的路徑.md",
     "其他資料站點.md",
     "未命名.md",
     "核心概念(Concepts)/多線程(multithreading)/assets/1571905221097.png",

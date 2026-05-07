@@ -1,20 +1,24 @@
 {
   "main": {
-    "id": "dfb472c244340c20",
+    "id": "7eb79f3e5fa27e7b",
     "type": "split",
     "children": [
       {
-        "id": "ac92eb39a94c6056",
+        "id": "2fdb603f6fc35850",
         "type": "tabs",
         "children": [
           {
-            "id": "424e50423ace3ee4",
+            "id": "c2c35b26b679dd5d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/二進制的四則運算.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新分頁"
+              "title": "二進制的四則運算"
             }
           }
         ]
@@ -23,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "769feeeed83db3c3",
+    "id": "cd802bf7dd1b330e",
     "type": "split",
     "children": [
       {
-        "id": "93c4044bfd3c29a4",
+        "id": "89d18e3476c43102",
         "type": "tabs",
         "children": [
           {
-            "id": "bf580f5c7538bec8",
+            "id": "41365d74ca3e1d92",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -44,13 +48,13 @@
             }
           },
           {
-            "id": "7e7a5768a53beab1",
+            "id": "03b6d973db1fd65f",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": true,
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -61,7 +65,7 @@
             }
           },
           {
-            "id": "93d064c2a3f251f7",
+            "id": "33aff67ddd72d11c",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -74,23 +78,22 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300
   },
   "right": {
-    "id": "fbab07264c48c7eb",
+    "id": "6bf979421c2a638c",
     "type": "split",
     "children": [
       {
-        "id": "9e72d8e38620e3dd",
+        "id": "9f0217ad8f377128",
         "type": "tabs",
         "children": [
           {
-            "id": "f9937945169d24f0",
+            "id": "a9220064337c853b",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "物件導向.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -100,11 +103,11 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 物件導向"
+              "title": "反向連結"
             }
           },
           {
-            "id": "bae2377a6c373f1f",
+            "id": "6da40567d7ed1bb4",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -117,7 +120,7 @@
             }
           },
           {
-            "id": "2a394fd3c7ff13bc",
+            "id": "fa743316bb64ba73",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -132,7 +135,7 @@
             }
           },
           {
-            "id": "e15bb1c9d66d4078",
+            "id": "030ccb4ba13d77e4",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -146,24 +149,25 @@
             }
           },
           {
-            "id": "9fdb8256012f18c7",
+            "id": "b08e4137402b06c9",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "conflict-files-obsidian-git.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "大綱"
+              "title": "conflict-files-obsidian-git 的大綱"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
@@ -174,57 +178,15 @@
       "daily-notes:開啟今天的每日筆記": false,
       "templates:插入模板": false,
       "command-palette:開啟命令面板": false,
-      "bases:建立新的 base": false
+      "bases:建立新的 base": false,
+      "flashcards-obsidian:Generate flashcards": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "424e50423ace3ee4",
+  "active": "c2c35b26b679dd5d",
   "lastOpenFiles": [
-    "計算機組織/基礎概念/待整理.md",
-    "計算機組織/基礎概念/組合語言/數值.md",
-    "計算機組織/基礎概念/組合語言/MIPS細節.md",
-    "計算機組織/基礎概念/組合語言/暫存器.md",
-    "計算機組織/基礎概念/組合語言/記憶體.md",
-    "計算機組織/基礎概念/組合語言/指令.md",
-    "計算機組織/基礎概念/計算機組織核心/機殼內部.md",
-    "計算機組織/基礎概念/計算機組織核心/常見的謬誤與陷阱.md",
-    "計算機組織/基礎概念/計算機組織核心/效能.md",
-    "計算機組織/基礎概念/計算機組織核心/功耗.md",
-    "計算機組織/基礎概念/計算機組織核心",
-    "考古題簡單分析/114/a07.md",
-    "計算機組織/C語言細節.md",
-    "計算機組織/待整理.md",
-    "計算機組織/指令集架構設計與規律性 (ISA Design & Regularity).md",
-    "計算機組織/未命名 1.md",
-    "計算機組織/基礎概念/計算機種類.md",
-    "計算機組織/效能評估、算術精度與物理限制 (Performance & Physical Limits).md",
-    "計算機組織/記憶體系統與局部性原理 (Memory Hierarchy & Locality).md",
-    "計算機組織/基礎概念/八大理念.md",
-    "計算機組織/基礎概念",
-    "計算機組織/程序呼叫與暫存器慣例 (Procedure Call & Registers).md",
-    "計算機組織/處理器管線化與危障機制 (Pipelining & Hazards).md",
-    "計算機組織/計算機組織.md",
-    "緩衝區/未命名",
-    "緩衝區/執行時間是唯一的可靠指標.md",
-    "考古題簡單分析/114/a10.md",
-    "計算機組織",
-    "計算機組織/計算機架構設計的五大歷史性決策謬誤.md",
-    "計算機組織/計算機組織/歡迎.md",
-    "計算機組織/計算機組織",
-    "計算機組織",
-    "新增資料夾",
-    "考古題簡單分析/114",
-    "考古題簡單分析",
-    "計算機組織/ch1-計算機抽象化與科技",
-    "Java/核心概念(Concepts)/IDEA源碼成員.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571732060388.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571655104091.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571652681276.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571905221097.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571901607504.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571880094854.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735715977.png",
-    "Untitled.canvas"
+    "計算機組織/浮點數表示與運算.md",
+    "conflict-files-obsidian-git.md",
+    "計算機組織/基礎概念/未命名.md"
   ]
 }

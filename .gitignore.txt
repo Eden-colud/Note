@@ -1,0 +1,21 @@
+# 忽略所有 Obsidian 的分頁與視窗狀態檔（這是衝突的主要來源）
+.obsidian/workspace
+.obsidian/workspace.json
+
+# 忽略子資料夾中重複的 Obsidian 設定檔（防止你單獨開啟子資料夾時產生衝突）
+**/ .obsidian/workspace
+**/ .obsidian/workspace.json
+
+# 忽略系統暫存與垃圾桶
+.DS_Store
+Thumbs.db
+.obsidian/trash/
+
+# 忽略你合併後的輸出檔（避免把餵給 NotebookLM 的大檔案又傳回 GitHub 造成重複）
+combined.md
+combined_*.md
+
+# 忽略程式執行檔與函式庫（如果你筆記裡有放的話）
+*.exe
+*.jar
+node_modules/

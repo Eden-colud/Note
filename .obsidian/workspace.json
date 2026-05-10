@@ -11,14 +11,10 @@
             "id": "c2c35b26b679dd5d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "計算機組織/二進制的四則運算.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "二進制的四則運算"
+              "title": "新分頁"
             }
           }
         ]
@@ -185,8 +181,8 @@
   },
   "active": "c2c35b26b679dd5d",
   "lastOpenFiles": [
-    "計算機組織/浮點數表示與運算.md",
     "計算機組織/二進制的四則運算.md",
+    "計算機組織/浮點數表示與運算.md",
     "新增 文字文件.txt",
     "conflict-files-obsidian-git.md",
     "計算機組織/基礎概念/未命名.md"

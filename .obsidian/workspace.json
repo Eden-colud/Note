@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/習題_單時脈週期實作分析.md",
+                "file": "計算機組織/單時脈週期實作分析.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "習題_單時脈週期實作分析"
+              "title": "單時脈週期實作分析"
+            }
+          },
+          {
+            "id": "808b00db33e969f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/控制訊號與管線化.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "控制訊號與管線化"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -183,14 +198,16 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "424e50423ace3ee4",
+  "active": "808b00db33e969f8",
   "lastOpenFiles": [
-    "計算機組織/資料路徑與控制單元.md",
+    "計算機組織/資料路徑.md",
+    "計算機組織/單時脈週期實作分析.md",
+    "計算機組織/單時脈週期概要.md",
     "計算機組織/控制訊號與管線化.md",
+    "計算機組織/常見的謬誤與陷阱.md",
     "資料堆/資料堆_Java.md",
     "資料堆/資料堆_計算機組織.md",
     "計算機組織/習題_算術運算3.md",
-    "計算機組織/習題_單時脈週期實作分析.md",
     "計算機組織/習題_算數運算2.md",
     "計算機組織/未命名.md",
     "計算機組織/習題_算術運算.md",
@@ -203,14 +220,12 @@
     "計算機組織/暫存器.md",
     "計算機組織/數值.md",
     "計算機組織/指令.md",
-    "計算機組織/常見的謬誤與陷阱.md",
     "計算機組織/功耗.md",
     "Java/阻塞隊列.md",
     "Java/鎖(lock).md",
     "Java/配置文件(properties).md",
     "Java/遍歷.md",
     "Java/送禮物.md",
-    "Java/迭代器(iterator).md",
     "Java/等待喚醒機制.png",
     "計算機組織/基礎概念/計算機組織核心",
     "計算機組織/基礎概念",

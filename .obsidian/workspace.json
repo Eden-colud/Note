@@ -1,14 +1,28 @@
 {
   "main": {
-    "id": "7eb79f3e5fa27e7b",
+    "id": "dfb472c244340c20",
     "type": "split",
     "children": [
       {
-        "id": "2fdb603f6fc35850",
+        "id": "ac92eb39a94c6056",
         "type": "tabs",
         "children": [
           {
-            "id": "c2c35b26b679dd5d",
+            "id": "424e50423ace3ee4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/單時脈週期實作分析.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "單時脈週期實作分析"
+            }
+          },
+          {
+            "id": "808b00db33e969f8",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,21 +36,35 @@
             }
           },
           {
-            "id": "286254e3c59860f6",
+            "id": "b64efe02c4d70f8b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/邏輯設計慣例.md",
+                "file": "計算機組織/資料路徑流向與效能權衡.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "邏輯設計慣例"
+              "title": "資料路徑流向與效能權衡"
             }
           },
           {
-            "id": "34493a5b09da7001",
+            "id": "f2140012f1da863b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/單時脈週期實作分析.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "單時脈週期實作分析"
+            }
+          },
+          {
+            "id": "bdd0394a7e3ad4f5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -48,23 +76,37 @@
               "icon": "lucide-file",
               "title": "管線化（Pipelining）概述"
             }
+          },
+          {
+            "id": "bd01533a0d552888",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/建立資料路徑.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "建立資料路徑"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "cd802bf7dd1b330e",
+    "id": "769feeeed83db3c3",
     "type": "split",
     "children": [
       {
-        "id": "89d18e3476c43102",
+        "id": "93c4044bfd3c29a4",
         "type": "tabs",
         "children": [
           {
-            "id": "41365d74ca3e1d92",
+            "id": "bf580f5c7538bec8",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -77,13 +119,13 @@
             }
           },
           {
-            "id": "03b6d973db1fd65f",
+            "id": "7e7a5768a53beab1",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
                 "query": "tag:#章節重點",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -94,7 +136,7 @@
             }
           },
           {
-            "id": "33aff67ddd72d11c",
+            "id": "93d064c2a3f251f7",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -108,22 +150,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
-    "id": "6bf979421c2a638c",
+    "id": "fbab07264c48c7eb",
     "type": "split",
     "children": [
       {
-        "id": "9f0217ad8f377128",
+        "id": "9e72d8e38620e3dd",
         "type": "tabs",
         "children": [
           {
-            "id": "a9220064337c853b",
+            "id": "f9937945169d24f0",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "物件導向.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,11 +176,11 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "反向連結"
+              "title": "Backlinks for 物件導向"
             }
           },
           {
-            "id": "6da40567d7ed1bb4",
+            "id": "bae2377a6c373f1f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -150,7 +193,7 @@
             }
           },
           {
-            "id": "fa743316bb64ba73",
+            "id": "2a394fd3c7ff13bc",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -165,7 +208,7 @@
             }
           },
           {
-            "id": "030ccb4ba13d77e4",
+            "id": "e15bb1c9d66d4078",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -179,69 +222,87 @@
             }
           },
           {
-            "id": "b08e4137402b06c9",
+            "id": "9fdb8256012f18c7",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "conflict-files-obsidian-git 的大綱"
+              "title": "大綱"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "flashcards-obsidian:Generate flashcards": false,
       "switcher:開啟快速切換": false,
       "graph:查看關聯圖": false,
       "canvas:建立新畫布": false,
       "daily-notes:開啟今天的每日筆記": false,
       "templates:插入模板": false,
       "command-palette:開啟命令面板": false,
-      "bases:建立新的 base": false,
-      "flashcards-obsidian:Generate flashcards": false,
-      "obsidian-git:Open Git source control": false
+      "bases:建立新的 base": false
     }
   },
-  "active": "34493a5b09da7001",
+  "active": "bd01533a0d552888",
   "lastOpenFiles": [
     "計算機組織/多週期實作.md",
-    "計算機組織/邏輯設計慣例.md",
     "計算機組織/簡易實作方案.md",
-    "計算機組織/管線化（Pipelining）概述.md",
+    "計算機組織/邏輯設計慣例.md",
     "計算機組織/建立資料路徑.md",
     "計算機組織/資料路徑.md",
     "計算機組織/單時脈週期實作分析.md",
-    "計算機組織/單時脈週期概要.md",
-    "計算機組織/控制訊號與管線化.md",
-    "計算機組織/數值.md",
-    "計算機組織/機殼內部.md",
-    "計算機組織/暫存器.md",
     "計算機組織/資料路徑流向與效能權衡.md",
-    "計算機組織/習題_算術運算.md",
+    "計算機組織/控制訊號與管線化.md",
     "計算機組織/常見的謬誤與陷阱.md",
-    "計算機組織/浮點數表示與運算.md",
-    "計算機組織/效能.md",
-    "計算機組織/功耗.md",
-    "計算機組織/二進制的四則運算.md",
-    "計算機組織/資料路徑與控制單元.md",
+    "計算機組織/管線化（Pipelining）概述.md",
+    "conflict-files-obsidian-git.md",
+    "計算機組織/單時脈週期概要.md",
+    "計算機組織/習題_算術運算.md",
+    "資料堆/資料堆_Java.md",
+    "資料堆/資料堆_計算機組織.md",
     "計算機組織/習題_算術運算3.md",
     "計算機組織/習題_算數運算2.md",
-    "計算機組織/combined.md",
-    "資料堆/資料堆_Java.md",
-    "資料堆",
-    "新增 文字文件.txt",
-    "conflict-files-obsidian-git.md",
-    "計算機組織/基礎概念/未命名.md"
+    "計算機組織/未命名.md",
+    "計算機組織/二進制的四則運算.md",
+    "計算機組織/效能.md",
+    "計算機組織/記憶體.md",
+    "計算機組織/指令集架構設計與規律性 (ISA Design & Regularity).md",
+    "計算機組織/浮點數表示與運算.md",
+    "計算機組織/機殼內部.md",
+    "計算機組織/暫存器.md",
+    "計算機組織/數值.md",
+    "Java/等待喚醒機制.png",
+    "計算機組織/基礎概念/計算機組織核心",
+    "計算機組織/基礎概念",
+    "緩衝區/未命名",
+    "計算機組織",
+    "計算機組織/計算機組織",
+    "計算機組織",
+    "新增資料夾",
+    "考古題簡單分析/114",
+    "考古題簡單分析",
+    "計算機組織/ch1-計算機抽象化與科技",
+    "Java/核心概念(Concepts)/IDEA源碼成員.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571732060388.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571655104091.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571652681276.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571905221097.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571901607504.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571880094854.png",
+    "Untitled.canvas"
   ]
 }

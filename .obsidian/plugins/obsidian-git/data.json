@@ -4,7 +4,7 @@
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 30,
-  "autoPushInterval": 3,
+  "autoPushInterval": 1,
   "autoPullInterval": 30,
   "autoPullOnBoot": true,
   "autoCommitOnlyStaged": false,

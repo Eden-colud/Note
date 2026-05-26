@@ -159,8 +159,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -269,7 +268,7 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "dd6a12f305f0051c",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
     "計算機組織/4.1~4.5.md",
     "計算機組織/4.6~4.10.md",

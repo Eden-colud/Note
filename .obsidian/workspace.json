@@ -152,7 +152,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#處理器",
+                "query": "#tag張ㄐ",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -173,7 +173,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -282,7 +283,7 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "2c7a0213d60724a5",
+  "active": "7e7a5768a53beab1",
   "lastOpenFiles": [
     "計算機組織/資料堆_計算機組織.md",
     "計算機組織/4.27.md",

@@ -152,7 +152,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "#tag張ㄐ",
+                "query": "章節重點",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,

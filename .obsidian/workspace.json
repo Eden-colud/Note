@@ -109,10 +109,14 @@
             "id": "aae3ae269d71b223",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新分頁"
+              "title": "conflict-files-obsidian-git"
             }
           }
         ],
@@ -280,7 +284,10 @@
   },
   "active": "aae3ae269d71b223",
   "lastOpenFiles": [
+    "計算機組織/機殼內部.md",
     "conflict-files-obsidian-git.md",
+    "計算機組織/4.21~4.25.md",
+    "計算機組織/4.26.md",
     "4.11~4.15.md",
     "計算機組織/4.6~4.10.md",
     "計算機組織/資料冒險：前饋與停頓.md",
@@ -303,9 +310,6 @@
     "計算機組織/資料路徑.md",
     "計算機組織/資料路徑流向與效能權衡.md",
     "計算機組織/常見的謬誤與陷阱.md",
-    "資料堆/資料堆_Java.md",
-    "計算機組織/效能.md",
-    "計算機組織/記憶體.md",
     "Java/等待喚醒機制.png",
     "計算機組織/基礎概念/計算機組織核心",
     "計算機組織/基礎概念",

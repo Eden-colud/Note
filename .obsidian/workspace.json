@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/乘法.md",
+                "file": "數值表示法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "乘法"
+              "title": "數值表示法"
             }
           }
         ],
@@ -242,8 +242,9 @@
   },
   "active": "674f049c8b2d94b3",
   "lastOpenFiles": [
-    "未命名.md",
     "計算機組織/乘法.md",
+    "未命名 1.md",
+    "數值表示法.md",
     "計算機組織/加法與減法.md",
     "計算機組織/透過指令實現平行處理 (ILP).md",
     "conflict-files-obsidian-git.md",
@@ -269,7 +270,6 @@
     "計算機組織/控制訊號與元件.md",
     "計算機組織/不同週期實作的差異.md",
     "計算機組織/4.27.md",
-    "計算機組織/4.26.md",
     "資料堆",
     "新增 文字文件.txt"
   ]

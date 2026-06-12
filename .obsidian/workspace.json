@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -145,8 +145,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -255,8 +254,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7240cb215aec1180",
+  "active": "41365d74ca3e1d92",
   "lastOpenFiles": [
+    "計算機組織/加法與減法.md",
     "計算機組織/算術習題part1.md",
     "計算機組織/算術習題part3.md",
     "計算機組織/管線化概述.md",
@@ -265,7 +265,6 @@
     "計算機組織/浮點數表示與運算.md",
     "計算機組織/除法.md",
     "計算機組織/乘法.md",
-    "計算機組織/加法與減法.md",
     "計算機組織/多週期實作.md",
     "計算機組織/控制訊號與元件.md",
     "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",

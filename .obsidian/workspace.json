@@ -131,7 +131,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -240,7 +241,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "03b6d973db1fd65f",
   "lastOpenFiles": [
     "計算機組織/算數運算2.md",
     "計算機組織/浮點數表示與運算.md",

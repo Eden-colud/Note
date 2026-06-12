@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/算術運算.md",
+                "file": "計算機組織/浮點數表示與運算.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "算術運算"
+              "title": "浮點數表示與運算"
             }
           }
         ],
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#二進制運算",
+                "query": "tag:#計算機算術",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -243,6 +243,9 @@
   },
   "active": "674f049c8b2d94b3",
   "lastOpenFiles": [
+    "計算機組織/算術運算3.md",
+    "計算機組織/算數運算2.md",
+    "計算機組織/算術運算.md",
     "計算機組織/浮點數表示與運算.md",
     "計算機組織/多週期實作.md",
     "計算機組織/控制訊號與元件.md",
@@ -266,9 +269,6 @@
     "未命名 1.md",
     "計算機組織/加法與減法.md",
     "計算機組織/透過指令實現平行處理 (ILP).md",
-    "conflict-files-obsidian-git.md",
-    "線性代數/矩陣運算.md",
-    "線性代數/矩陣轉置.md",
     "線性代數",
     "處理器",
     "資料堆",

@@ -97,7 +97,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "什麼是演算法.md",
+                "file": "演算法/什麼是演算法.md",
                 "mode": "source",
                 "source": false
               },
@@ -268,10 +268,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dcd760eb906a96e7",
+  "active": "41365d74ca3e1d92",
   "lastOpenFiles": [
+    "演算法",
     "計算機組織/算術習題part1.md",
-    "什麼是演算法.md",
+    "演算法/什麼是演算法.md",
     "計算機組織/加法與減法.md",
     "計算機組織/算術習題part3.md",
     "計算機組織/管線化概述.md",
@@ -295,7 +296,6 @@
     "計算機組織/4.27.md",
     "計算機組織/4.26.md",
     "計算機組織/4.28.md",
-    "計算機組織/數值表示法與堆疊加法器.md",
     "線性代數",
     "處理器",
     "資料堆",

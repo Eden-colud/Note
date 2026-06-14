@@ -139,7 +139,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "雜湊表 (Hash table).md",
+                "file": "演算法/雜湊表 (Hash table).md",
                 "mode": "source",
                 "source": false
               },
@@ -310,10 +310,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9302399e90744375",
+  "active": "41365d74ca3e1d92",
   "lastOpenFiles": [
     "演算法/快速排序法與廣度優先搜尋.md",
-    "雜湊表 (Hash table).md",
+    "演算法/雜湊表 (Hash table).md",
     "演算法/二元搜尋與選擇排序.md",
     "演算法/什麼是演算法.md",
     "演算法",

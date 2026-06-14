@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "雜湊表.md",
+                "file": "雜湊表 (Hash table).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "雜湊表"
+              "title": "雜湊表 (Hash table)"
             }
           }
         ],
@@ -313,7 +313,7 @@
   "active": "9302399e90744375",
   "lastOpenFiles": [
     "演算法/快速排序法與廣度優先搜尋.md",
-    "雜湊表.md",
+    "雜湊表 (Hash table).md",
     "演算法/二元搜尋與選擇排序.md",
     "演算法/什麼是演算法.md",
     "演算法",

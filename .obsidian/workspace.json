@@ -236,7 +236,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#章節重點",
+                "query": "tag:#計算機算術",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -257,7 +257,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -368,10 +369,11 @@
   },
   "active": "d437e0a6b643eed1",
   "lastOpenFiles": [
+    "計算機組織/乘法.pdf",
+    "計算機組織/加法與減法.md",
+    "計算機組織/乘法.md",
     "計算機組織/不同週期實作的差異.md",
     "計算機組織/記憶體.md",
-    "計算機組織/乘法.md",
-    "計算機組織/加法與減法.md",
     "線性代數/矩陣運算.md",
     "線性代數/未命名.md",
     "線性代數/矩陣轉置.md",
@@ -394,7 +396,6 @@
     "計算機組織/多週期實作.md",
     "計算機組織/資料冒險：前饋與停頓.md",
     "資料堆/資料堆_計算機組織.md",
-    "計算機組織/4.26.md",
     "Java/等待喚醒機制.png",
     "計算機組織/基礎概念/計算機組織核心",
     "計算機組織/基礎概念",

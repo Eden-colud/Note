@@ -201,7 +201,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -310,7 +311,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "03b6d973db1fd65f",
   "lastOpenFiles": [
     "演算法/快速排序法與廣度優先搜尋.md",
     "演算法/雜湊表 (Hash table).md",

@@ -148,17 +148,17 @@
             }
           },
           {
-            "id": "a9b9ea3025d5b00a",
+            "id": "b882732e49bcb896",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
+                "file": "臨時筆記.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
+              "title": "臨時筆記"
             }
           }
         ],
@@ -324,10 +324,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "b882732e49bcb896",
   "lastOpenFiles": [
-    "計算機組織/浮點數表示與運算.md",
     "conflict-files-obsidian-git.md",
+    "臨時筆記.md",
+    "計算機組織/浮點數表示與運算.md",
     "計算機組織/資料堆_計算機組織.md",
     "計算機組織/除法.pdf",
     "計算機組織/加法與減法.pdf",
@@ -355,7 +356,6 @@
     "計算機組織/簡易實作方案.md",
     "計算機組織/邏輯設計慣例.md",
     "計算機組織/建立資料路徑.md",
-    "計算機組織/不同週期實作的差異.md",
     "線性代數",
     "處理器",
     "資料堆",

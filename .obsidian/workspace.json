@@ -153,12 +153,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "NotebookLM應用擴展.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "NotebookLM應用擴展"
             }
           }
         ],
@@ -327,7 +327,7 @@
   "active": "cc7695d2d0b37f42",
   "lastOpenFiles": [
     "計算機組織/浮點數表示與運算.md",
-    "未命名.md",
+    "NotebookLM應用擴展.md",
     "conflict-files-obsidian-git.md",
     "臨時筆記.md",
     "計算機組織/資料堆_計算機組織.md",

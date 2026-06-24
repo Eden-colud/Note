@@ -146,9 +146,23 @@
               "icon": "lucide-file",
               "title": "浮點數表示與運算"
             }
+          },
+          {
+            "id": "cc7695d2d0b37f42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -310,11 +324,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "cc7695d2d0b37f42",
   "lastOpenFiles": [
+    "計算機組織/浮點數表示與運算.md",
+    "未命名.md",
     "conflict-files-obsidian-git.md",
     "臨時筆記.md",
-    "計算機組織/浮點數表示與運算.md",
     "計算機組織/資料堆_計算機組織.md",
     "計算機組織/除法.pdf",
     "計算機組織/加法與減法.pdf",
@@ -341,7 +356,6 @@
     "計算機組織/管線化資料路徑與控制.md",
     "計算機組織/簡易實作方案.md",
     "計算機組織/邏輯設計慣例.md",
-    "計算機組織/建立資料路徑.md",
     "線性代數",
     "處理器",
     "資料堆",

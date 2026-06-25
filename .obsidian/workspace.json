@@ -153,12 +153,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java 基础.md",
+                "file": "NotebookLM應用擴展.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Java 基础"
+              "title": "NotebookLM應用擴展"
             }
           }
         ],
@@ -326,8 +326,8 @@
   },
   "active": "cc7695d2d0b37f42",
   "lastOpenFiles": [
-    "NotebookLM應用擴展.md",
     "Java 基础.md",
+    "NotebookLM應用擴展.md",
     "計算機組織/浮點數表示與運算.md",
     "conflict-files-obsidian-git.md",
     "臨時筆記.md",

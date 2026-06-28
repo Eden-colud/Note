@@ -1,14 +1,28 @@
 {
   "main": {
-    "id": "7eb79f3e5fa27e7b",
+    "id": "dfb472c244340c20",
     "type": "split",
     "children": [
       {
-        "id": "2fdb603f6fc35850",
+        "id": "ac92eb39a94c6056",
         "type": "tabs",
         "children": [
           {
-            "id": "c2c35b26b679dd5d",
+            "id": "424e50423ace3ee4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/單時脈週期實作分析.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "單時脈週期實作分析"
+            }
+          },
+          {
+            "id": "808b00db33e969f8",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +36,77 @@
             }
           },
           {
-            "id": "286254e3c59860f6",
+            "id": "b64efe02c4d70f8b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/資料路徑流向與效能權衡.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "資料路徑流向與效能權衡"
+            }
+          },
+          {
+            "id": "f2140012f1da863b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/單時脈週期實作分析.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "單時脈週期實作分析"
+            }
+          },
+          {
+            "id": "bdd0394a7e3ad4f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/管線化（Pipelining）概述.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "管線化（Pipelining）概述"
+            }
+          },
+          {
+            "id": "bd01533a0d552888",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/4.1~4.5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4.1~4.5"
+            }
+          },
+          {
+            "id": "dd6a12f305f0051c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "計算機組織/4.26.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4.26"
+            }
+          },
+          {
+            "id": "2c7a0213d60724a5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -36,49 +120,63 @@
             }
           },
           {
-            "id": "34493a5b09da7001",
+            "id": "2d127849a118f923",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/建立資料路徑.md",
+                "file": "計算機組織/控制訊號與元件.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "建立資料路徑"
+              "title": "控制訊號與元件"
             }
           },
           {
-            "id": "ee40b393ead6c561",
+            "id": "24572ec81f670e38",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/管線化資料路徑與控制.md",
+                "file": "計算機組織/管線化總結.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "管線化資料路徑與控制"
+              "title": "管線化總結"
             }
           },
           {
-            "id": "674f049c8b2d94b3",
+            "id": "40f3c15272864f8f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/算術習題part1.md",
+                "file": "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "算術習題part1"
+              "title": "動態分支預測 (Dynamic Branch Prediction)"
             }
           },
           {
-            "id": "7240cb215aec1180",
+            "id": "1745541fd66af776",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "線性代數/矩陣運算.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "矩陣運算"
+            }
+          },
+          {
+            "id": "55ccf73bd212d64c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -92,63 +190,35 @@
             }
           },
           {
-            "id": "dcd760eb906a96e7",
+            "id": "d437e0a6b643eed1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "演算法/什麼是演算法.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "什麼是演算法"
-            }
-          },
-          {
-            "id": "ae3dd605000e7d38",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "演算法/二元搜尋與選擇排序.md",
+                "file": "計算機組織/加法與減法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "二元搜尋與選擇排序"
+              "title": "加法與減法"
             }
           },
           {
-            "id": "4f3800e40f365f8e",
+            "id": "7c67450bb2e9ac08",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "演算法/快速排序法與廣度優先搜尋.md",
+                "file": "計算機組織/加法與減法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "快速排序法與廣度優先搜尋"
+              "title": "加法與減法"
             }
           },
           {
-            "id": "9302399e90744375",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "計算機組織/浮點數表示與運算.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "浮點數表示與運算"
-            }
-          },
-          {
-            "id": "cc7695d2d0b37f42",
+            "id": "9a7b3e0a9dca49b7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -162,21 +232,21 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "cd802bf7dd1b330e",
+    "id": "769feeeed83db3c3",
     "type": "split",
     "children": [
       {
-        "id": "89d18e3476c43102",
+        "id": "93c4044bfd3c29a4",
         "type": "tabs",
         "children": [
           {
-            "id": "41365d74ca3e1d92",
+            "id": "bf580f5c7538bec8",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -189,13 +259,13 @@
             }
           },
           {
-            "id": "03b6d973db1fd65f",
+            "id": "7e7a5768a53beab1",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
                 "query": "tag:#計算機算術",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -206,7 +276,7 @@
             }
           },
           {
-            "id": "33aff67ddd72d11c",
+            "id": "93d064c2a3f251f7",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -219,22 +289,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
-    "id": "6bf979421c2a638c",
+    "id": "fbab07264c48c7eb",
     "type": "split",
     "children": [
       {
-        "id": "9f0217ad8f377128",
+        "id": "9e72d8e38620e3dd",
         "type": "tabs",
         "children": [
           {
-            "id": "a9220064337c853b",
+            "id": "f9937945169d24f0",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "物件導向.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -244,11 +315,11 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "反向連結"
+              "title": "Backlinks for 物件導向"
             }
           },
           {
-            "id": "6da40567d7ed1bb4",
+            "id": "bae2377a6c373f1f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -261,7 +332,7 @@
             }
           },
           {
-            "id": "fa743316bb64ba73",
+            "id": "2a394fd3c7ff13bc",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -276,7 +347,7 @@
             }
           },
           {
-            "id": "030ccb4ba13d77e4",
+            "id": "e15bb1c9d66d4078",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -290,75 +361,87 @@
             }
           },
           {
-            "id": "b08e4137402b06c9",
+            "id": "9fdb8256012f18c7",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "conflict-files-obsidian-git 的大綱"
+              "title": "大綱"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "flashcards-obsidian:Generate flashcards": false,
       "switcher:開啟快速切換": false,
       "graph:查看關聯圖": false,
       "canvas:建立新畫布": false,
       "daily-notes:開啟今天的每日筆記": false,
       "templates:插入模板": false,
       "command-palette:開啟命令面板": false,
-      "bases:建立新的 base": false,
-      "flashcards-obsidian:Generate flashcards": false,
-      "obsidian-git:Open Git source control": false
+      "bases:建立新的 base": false
     }
   },
-  "active": "cc7695d2d0b37f42",
+  "active": "9a7b3e0a9dca49b7",
   "lastOpenFiles": [
-    "Java 基础.md",
-    "NotebookLM應用擴展.md",
-    "計算機組織/浮點數表示與運算.md",
-    "conflict-files-obsidian-git.md",
-    "臨時筆記.md",
-    "計算機組織/資料堆_計算機組織.md",
-    "計算機組織/除法.pdf",
-    "計算機組織/加法與減法.pdf",
-    "計算機組織/乘法.pdf",
     "計算機組織/除法.md",
+    "NotebookLM應用擴展.md",
+    "Java 基础.md",
+    "計算機組織/除法.pdf",
+    "除法.md",
+    "計算機組織/乘法.pdf",
+    "計算機組織/乘法.md",
+    "計算機組織/算術運算3.md",
+    "計算機組織/算術運算.md",
+    "計算機組織/算數運算2.md",
+    "計算機組織/加法與減法.md",
+    "conflict-files-obsidian-git.md",
+    "考古題分析/114/a10.md",
+    "考古題分析/114/a09.md",
+    "考古題分析/114/a08.md",
+    "考古題分析/114/a07.md",
+    "考古題分析/114/a06.md",
+    "考古題分析/114/a05.md",
+    "考古題分析/114/a04.md",
+    "考古題分析/114/a03.md",
+    "考古題分析/114/a02.md",
+    "考古題分析/114/a01.md",
+    "考古題分析/114",
+    "考古題分析",
     "演算法/雜湊表 (Hash table).md",
     "演算法/快速排序法與廣度優先搜尋.md",
-    "演算法/二元搜尋與選擇排序.md",
     "演算法/什麼是演算法.md",
+    "演算法/二元搜尋與選擇排序.md",
     "演算法",
-    "計算機組織/算術習題part1.md",
-    "計算機組織/加法與減法.md",
-    "計算機組織/算術習題part3.md",
-    "計算機組織/管線化概述.md",
-    "計算機組織/算術習題part2.md",
-    "計算機組織/4.16~4.20.md",
-    "計算機組織/乘法.md",
-    "計算機組織/多週期實作.md",
-    "計算機組織/控制訊號與元件.md",
-    "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",
-    "計算機組織/資料路徑分類.md",
-    "計算機組織/資料冒險：前饋與停頓.md",
-    "計算機組織/管線化總結.md",
-    "計算機組織/管線化資料路徑與控制.md",
-    "計算機組織/簡易實作方案.md",
+    "計算機組織/加法與減法.pdf",
+    "計算機組織/不同週期實作的差異.md",
+    "計算機組織/記憶體.md",
     "線性代數",
-    "處理器",
-    "資料堆",
-    "新增 文字文件.txt"
+    "Java/等待喚醒機制.png",
+    "計算機組織/基礎概念/計算機組織核心",
+    "計算機組織/基礎概念",
+    "緩衝區/未命名",
+    "Java/核心概念(Concepts)/IDEA源碼成員.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571732060388.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571655104091.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571652681276.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571905221097.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571901607504.png",
+    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571880094854.png",
+    "Untitled.canvas"
   ]
 }

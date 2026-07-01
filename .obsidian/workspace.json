@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "線性回歸.md",
+                "file": "NotebookLM應用擴展.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "線性回歸"
+              "title": "NotebookLM應用擴展"
             }
           }
         ],
@@ -340,10 +340,11 @@
   },
   "active": "41365d74ca3e1d92",
   "lastOpenFiles": [
+    "深度學習/線性回歸.md",
+    "A",
     "未命名 1",
     "conflict-files-obsidian-git.md",
-    "線性回歸.md",
-    "概要.md",
+    "深度學習/概要.md",
     "深度學習",
     "NotebookLM應用擴展.md",
     "Java 基础.md",
@@ -373,7 +374,6 @@
     "計算機組織/資料冒險：前饋與停頓.md",
     "線性代數",
     "處理器",
-    "資料堆",
-    "新增 文字文件.txt"
+    "資料堆"
   ]
 }

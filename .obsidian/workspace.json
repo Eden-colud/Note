@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度學習/概要.md",
+                "file": "深度學習/邏輯回歸（Logistic Regression）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "概要"
+              "title": "邏輯回歸（Logistic Regression）"
             }
           }
         ],
@@ -340,12 +340,13 @@
   },
   "active": "843da893bfce546f",
   "lastOpenFiles": [
+    "深度學習/概要.md",
+    "深度學習/邏輯回歸（Logistic Regression）.md",
     "NotebookLM應用擴展.md",
     "深度學習/線性回歸.md",
     "A",
     "未命名 1",
     "conflict-files-obsidian-git.md",
-    "深度學習/概要.md",
     "深度學習",
     "Java 基础.md",
     "計算機組織/浮點數表示與運算.md",

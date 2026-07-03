@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NotebookLM應用擴展.md",
+                "file": "深度學習/概要.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NotebookLM應用擴展"
+              "title": "概要"
             }
           }
         ],
@@ -338,15 +338,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "843da893bfce546f",
   "lastOpenFiles": [
+    "NotebookLM應用擴展.md",
     "深度學習/線性回歸.md",
     "A",
     "未命名 1",
     "conflict-files-obsidian-git.md",
     "深度學習/概要.md",
     "深度學習",
-    "NotebookLM應用擴展.md",
     "Java 基础.md",
     "計算機組織/浮點數表示與運算.md",
     "臨時筆記.md",

@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度學習/線性回歸（Linear Regression）.md",
+                "file": "深度學習/目前學習階段.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "線性回歸（Linear Regression）"
+              "title": "目前學習階段"
             }
           }
         ],
@@ -340,8 +340,9 @@
   },
   "active": "843da893bfce546f",
   "lastOpenFiles": [
-    "深度學習/邏輯回歸（Logistic Regression）.md",
     "深度學習/線性回歸（Linear Regression）.md",
+    "深度學習/目前學習階段.md",
+    "深度學習/邏輯回歸（Logistic Regression）.md",
     "深度學習/概要.md",
     "NotebookLM應用擴展.md",
     "A",
@@ -372,7 +373,6 @@
     "計算機組織/控制訊號與元件.md",
     "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",
     "計算機組織/資料路徑分類.md",
-    "計算機組織/資料冒險：前饋與停頓.md",
     "線性代數",
     "處理器",
     "資料堆"

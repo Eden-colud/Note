@@ -181,12 +181,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度學習/目前學習階段.md",
+                "file": "深度學習/額外風險.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "目前學習階段"
+              "title": "額外風險"
             }
           }
         ],
@@ -356,6 +356,7 @@
   "lastOpenFiles": [
     "深度學習/臨時紀錄.md",
     "深度學習/目前學習階段.md",
+    "深度學習/額外風險.md",
     "AI應用/未命名.md",
     "AI應用",
     "深度學習/線性回歸（Linear Regression）.md",
@@ -387,7 +388,6 @@
     "計算機組織/4.16~4.20.md",
     "計算機組織/乘法.md",
     "計算機組織/多週期實作.md",
-    "計算機組織/控制訊號與元件.md",
     "線性代數",
     "處理器"
   ]

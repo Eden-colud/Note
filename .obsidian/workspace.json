@@ -195,12 +195,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "學習成本研究/額外風險.md",
+                "file": "學習成本研究/目前學習階段.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "額外風險"
+              "title": "目前學習階段"
             }
           },
           {
@@ -383,8 +383,8 @@
   "active": "5d06c80a70aeef2b",
   "lastOpenFiles": [
     "學習成本研究/工作鏈_被動線.md",
-    "學習成本研究/額外風險.md",
     "學習成本研究/目前學習階段.md",
+    "學習成本研究/額外風險.md",
     "深度學習/臨時紀錄.md",
     "學習成本研究/NotebookLM應用擴展.md",
     "學習成本研究",

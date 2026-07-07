@@ -195,7 +195,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度學習/額外風險.md",
+                "file": "學習成本研究/額外風險.md",
                 "mode": "source",
                 "source": false
               },
@@ -209,12 +209,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度學習/工作鏈.md",
+                "file": "學習成本研究/目前學習階段.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "工作鏈"
+              "title": "目前學習階段"
             }
           }
         ],
@@ -380,16 +380,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "5d06c80a70aeef2b",
   "lastOpenFiles": [
-    "未命名",
-    "深度學習/learning_risk_flowchart.png",
-    "深度學習/額外風險.md",
-    "深度學習/工作鏈.md",
-    "深度學習/目前學習階段.md",
     "深度學習/臨時紀錄.md",
+    "學習成本研究/工作鏈.md",
+    "學習成本研究/NotebookLM應用擴展.md",
+    "學習成本研究",
+    "學習成本研究/learning_risk_flowchart.png",
+    "學習成本研究/額外風險.md",
+    "學習成本研究/目前學習階段.md",
     "深度學習/神經網絡.md",
-    "NotebookLM應用擴展.md",
     "AI應用/未命名.md",
     "AI應用",
     "深度學習/線性回歸（Linear Regression）.md",
@@ -417,7 +417,6 @@
     "計算機組織/算術習題part3.md",
     "計算機組織/管線化概述.md",
     "計算機組織/算術習題part2.md",
-    "線性代數",
-    "處理器"
+    "線性代數"
   ]
 }

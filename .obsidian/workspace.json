@@ -373,7 +373,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "標籤"
+              "title": "Tags"
             }
           },
           {
@@ -425,11 +425,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6da40567d7ed1bb4",
+  "active": "884c9ae8d6ecdbd4",
   "lastOpenFiles": [
+    "計算機組織/算術習題part1.md",
+    "計算機組織/算術習題part2.md",
     "計算機組織/管線化概述.md",
     "計算機組織/數值.md",
-    "計算機組織/算術習題part1.md",
     "計算機組織/資料路徑分類.md",
     "計算機組織/資料冒險：前饋與停頓.md",
     "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",
@@ -438,7 +439,6 @@
     "計算機組織/記憶體.md",
     "計算機組織/常見的謬誤與陷阱.md",
     "計算機組織/暫存器.md",
-    "計算機組織/算術習題part2.md",
     "計算機組織/透過指令實現平行處理 (ILP).md",
     "計算機組織/效能.md",
     "計算機組織/浮點數表示與運算.md",

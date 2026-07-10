@@ -249,12 +249,14 @@
             "id": "884c9ae8d6ecdbd4",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "計算機組織/加法與減法.pdf"
+                "file": "計算機組織/除法.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "加法與減法"
+              "icon": "lucide-file",
+              "title": "除法"
             }
           }
         ],
@@ -331,7 +333,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "計算機組織/加法與減法.pdf",
+                "file": "計算機組織/除法.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -341,7 +343,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "加法與減法 的反向連結"
+              "title": "除法 的反向連結"
             }
           },
           {
@@ -350,11 +352,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "計算機組織/除法.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "對外連結"
+              "title": "除法 的對外連結"
             }
           },
           {
@@ -405,7 +408,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -420,9 +424,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41365d74ca3e1d92",
+  "active": "884c9ae8d6ecdbd4",
   "lastOpenFiles": [
+    "計算機組織/算術習題part2.md",
+    "計算機組織/算術習題part1.md",
+    "計算機組織/資料路徑分類.md",
+    "計算機組織/資料冒險：前饋與停頓.md",
+    "計算機組織/控制訊號與元件.md",
+    "計算機組織/乘法.md",
     "計算機組織/多週期實作.md",
+    "計算機組織/建立資料路徑.md",
+    "計算機組織/除法.pdf",
+    "計算機組織/乘法.pdf",
     "計算機組織/加法與減法.pdf",
     "計算機組織/功耗.md",
     "計算機組織/4.6~4.10.md",
@@ -445,18 +458,10 @@
     "學習成本研究/額外風險.md",
     "學習成本研究",
     "學習成本研究/learning_risk_flowchart.png",
-    "AI應用/未命名.md",
     "AI應用",
-    "深度學習/概要.md",
     "A",
     "未命名 1",
-    "conflict-files-obsidian-git.md",
     "深度學習",
-    "Java 基础.md",
-    "計算機組織/浮點數表示與運算.md",
-    "臨時筆記.md",
-    "計算機組織/除法.pdf",
-    "計算機組織/乘法.pdf",
     "演算法"
   ]
 }

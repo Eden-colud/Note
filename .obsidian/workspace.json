@@ -404,12 +404,12 @@
               "title": "conflict-files-obsidian-git 的大綱"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -424,13 +424,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "884c9ae8d6ecdbd4",
+  "active": "6da40567d7ed1bb4",
   "lastOpenFiles": [
+    "計算機組織/除法.md",
     "計算機組織/算術習題part2.md",
     "計算機組織/算術習題part1.md",
     "計算機組織/資料路徑分類.md",
-    "計算機組織/資料冒險：前饋與停頓.md",
     "計算機組織/控制訊號與元件.md",
+    "計算機組織/資料冒險：前饋與停頓.md",
     "計算機組織/乘法.md",
     "計算機組織/多週期實作.md",
     "計算機組織/建立資料路徑.md",
@@ -455,7 +456,6 @@
     "深度學習/邏輯回歸.md",
     "學習成本研究/NotebookLM應用擴展.md",
     "學習成本研究/工作鏈_被動線.md",
-    "學習成本研究/額外風險.md",
     "學習成本研究",
     "學習成本研究/learning_risk_flowchart.png",
     "AI應用",

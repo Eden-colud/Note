@@ -1,5 +1,5 @@
 #計算機算術  #習題檢討 
-### 1. 進階除法硬體演算法 (Division Hardware)
+### 1. 進階[[除法]]硬體演算法 (Division Hardware)
 
 - **恢復式除法 (Restoring Division)**：這是基礎的除法演算法，核心邏輯為「嘗試減法 $\rightarrow$ 若結果為負則加回（Restore） $\rightarrow$ 設定商位元為 0」。
 - **迭代次數規則**：在執行 $n$ 位元的除法時，硬體通常需要執行 **$n+1$** 次迭代才能得到最終的商與餘數。

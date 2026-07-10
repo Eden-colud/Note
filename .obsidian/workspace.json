@@ -251,13 +251,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/常見的謬誤與陷阱.md",
+                "file": "計算機組織/算術習題part2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "常見的謬誤與陷阱"
+              "title": "算術習題part2"
             }
           }
         ],
@@ -334,7 +334,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "計算機組織/常見的謬誤與陷阱.md",
+                "file": "計算機組織/算術習題part2.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -344,7 +344,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 常見的謬誤與陷阱"
+              "title": "Backlinks for 算術習題part2"
             }
           },
           {
@@ -353,12 +353,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "計算機組織/常見的謬誤與陷阱.md",
+                "file": "計算機組織/算術習題part2.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 常見的謬誤與陷阱"
+              "title": "Outgoing links from 算術習題part2"
             }
           },
           {
@@ -425,20 +425,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "884c9ae8d6ecdbd4",
+  "active": "6da40567d7ed1bb4",
   "lastOpenFiles": [
-    "計算機組織/暫存器.md",
-    "計算機組織/除法.md",
-    "計算機組織/算術習題part2.md",
     "計算機組織/管線化概述.md",
+    "計算機組織/數值.md",
+    "計算機組織/算術習題part1.md",
+    "計算機組織/資料路徑分類.md",
+    "計算機組織/資料冒險：前饋與停頓.md",
+    "計算機組織/動態分支預測 (Dynamic Branch Prediction).md",
+    "計算機組織/控制訊號與元件.md",
+    "計算機組織/除法.md",
+    "計算機組織/記憶體.md",
+    "計算機組織/常見的謬誤與陷阱.md",
+    "計算機組織/暫存器.md",
+    "計算機組織/算術習題part2.md",
     "計算機組織/透過指令實現平行處理 (ILP).md",
     "計算機組織/效能.md",
     "計算機組織/浮點數表示與運算.md",
-    "計算機組織/記憶體.md",
-    "計算機組織/算術習題part1.md",
-    "計算機組織/資料路徑分類.md",
-    "計算機組織/控制訊號與元件.md",
-    "計算機組織/資料冒險：前饋與停頓.md",
     "計算機組織/乘法.md",
     "計算機組織/多週期實作.md",
     "計算機組織/建立資料路徑.md",
@@ -453,10 +456,7 @@
     "計算機組織/4.27.md",
     "深度學習/卷積層與最大池化.md",
     "深度學習/線性回歸.md",
-    "python/臨時紀錄.md",
     "python",
-    "循環.md",
-    "pycharm快捷鍵.md",
     "學習成本研究",
     "學習成本研究/learning_risk_flowchart.png",
     "AI應用",

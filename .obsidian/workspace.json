@@ -251,12 +251,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "python/語法備忘.md",
+                "file": "混沌支點.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "語法備忘"
+              "title": "混沌支點"
             }
           }
         ],
@@ -422,11 +422,11 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "e87075d915b9c4e5",
   "lastOpenFiles": [
+    "python/語法備忘.md",
     "混沌支點.md",
     "python/數據容器.md",
-    "python/語法備忘.md",
     "學習成本研究/目前學習階段.md",
     "python/其他發現.md",
     "計算機組織/浮點數表示與運算.md",

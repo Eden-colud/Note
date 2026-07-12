@@ -237,12 +237,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/浮點數表示與運算.md",
+                "file": "python/臨時紀錄.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "浮點數表示與運算"
+              "title": "臨時紀錄"
             }
           }
         ],
@@ -410,8 +410,8 @@
   },
   "active": "3747b1a63c6303da",
   "lastOpenFiles": [
-    "conflict-files-obsidian-git.md",
     "計算機組織/浮點數表示與運算.md",
+    "conflict-files-obsidian-git.md",
     "深度學習.md",
     "深度學習/臨時紀錄.md",
     "深度學習/邏輯回歸.md",

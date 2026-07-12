@@ -251,12 +251,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "python/臨時紀錄.md",
+                "file": "python/未命名.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "臨時紀錄"
+              "title": "未命名"
             }
           }
         ],
@@ -424,8 +424,9 @@
   },
   "active": "e87075d915b9c4e5",
   "lastOpenFiles": [
-    "python/語法備忘.md",
     "python/臨時紀錄.md",
+    "python/未命名.md",
+    "python/語法備忘.md",
     "計算機組織/浮點數表示與運算.md",
     "conflict-files-obsidian-git.md",
     "深度學習.md",
@@ -454,7 +455,6 @@
     "考古題分析/114/a10.md",
     "考古題分析/114/a09.md",
     "考古題分析/114/a08.md",
-    "考古題分析/114/a07.md",
     "考古題分析/114",
     "考古題分析",
     "演算法",

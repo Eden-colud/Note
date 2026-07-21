@@ -237,12 +237,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織/控制訊號與元件.md",
+                "file": "計算機組織/4.28.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "控制訊號與元件"
+              "title": "4.28"
             }
           }
         ],
@@ -408,8 +408,17 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "3747b1a63c6303da",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
+    "計算機組織/4.1~4.5.md",
+    "計算機組織/4.6~4.10.md",
+    "計算機組織/4.11~4.15.md",
+    "計算機組織/邏輯設計慣例.md",
+    "計算機組織/機殼內部.md",
+    "計算機組織/簡易實作方案.md",
+    "計算機組織/控制訊號與元件.md",
+    "計算機組織/透過指令實現平行處理 (ILP).md",
+    "計算機組織/資料冒險：前饋與停頓.md",
     "計算機組織/常見的謬誤與陷阱.md",
     "Java/複習順位.md",
     "Java/ArrayList.md",
@@ -432,18 +441,9 @@
     "學習成本研究/目前學習階段.md",
     "python/其他發現.md",
     "計算機組織/浮點數表示與運算.md",
-    "conflict-files-obsidian-git.md",
-    "深度學習.md",
-    "深度學習/臨時紀錄.md",
-    "深度學習/邏輯回歸.md",
-    "深度學習/神經網絡.md",
-    "深度學習/線性回歸.md",
-    "深度學習/卷積層與最大池化.md",
     "深度學習",
-    "學習成本研究/NotebookLM應用擴展.md",
     "學習成本研究",
     "python",
-    "python/pycharm快捷鍵.md",
     "計算機組織/除法.pdf",
     "計算機組織/乘法.pdf",
     "Java/等待喚醒機制.png",

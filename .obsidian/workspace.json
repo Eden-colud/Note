@@ -235,10 +235,14 @@
             "id": "3747b1a63c6303da",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Java/LinkedHash.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新分頁"
+              "title": "LinkedHash"
             }
           }
         ],
@@ -404,8 +408,11 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "3747b1a63c6303da",
   "lastOpenFiles": [
+    "Java/Hash.md",
+    "Java/ArrayList.md",
+    "Java/複習順位.md",
     "演算法.zip",
     "線性代數.zip",
     "考古題分析.zip",
@@ -439,9 +446,6 @@
     "計算機組織/算術運算3.md",
     "計算機組織/算術運算.md",
     "計算機組織/算數運算2.md",
-    "計算機組織/加法與減法.md",
-    "考古題分析/114/a10.md",
-    "考古題分析/114",
     "Java/等待喚醒機制.png",
     "Java/核心概念(Concepts)/IDEA源碼成員.png",
     "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",

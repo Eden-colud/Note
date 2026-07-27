@@ -235,14 +235,10 @@
             "id": "3747b1a63c6303da",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "演算法/雜湊表 (Hash table).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "雜湊表 (Hash table)"
+              "title": "新分頁"
             }
           }
         ],
@@ -397,8 +393,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
-      "flashcards-obsidian:Generate flashcards": false,
       "switcher:開啟快速切換": false,
       "graph:查看關聯圖": false,
       "canvas:建立新畫布": false,

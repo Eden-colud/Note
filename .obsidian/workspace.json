@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法分類.md",
+                "file": "各個算法的不同.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "算法分類"
+              "title": "各個算法的不同"
             }
           }
         ],
@@ -165,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "算法分類.md",
+                "file": "各個算法的不同.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "算法分類 的反向連結"
+              "title": "各個算法的不同 的反向連結"
             }
           },
           {
@@ -184,12 +184,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "算法分類.md",
+                "file": "各個算法的不同.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "算法分類 的對外連結"
+              "title": "各個算法的不同 的對外連結"
             }
           },
           {
@@ -269,7 +269,7 @@
   "active": "19cb5cffd0b67f8a",
   "lastOpenFiles": [
     "回歸與分類的差異.md",
-    "算法分類.md",
+    "各個算法的不同.md",
     "文獻筆記/機器學習概述.md",
     "文獻筆記/AI_ML_DL.md",
     "半監督學習的目的.md",

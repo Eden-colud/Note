@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/機器學習概述.md",
+                "file": "永久筆記/人工智慧.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "機器學習概述"
+              "title": "人工智慧"
             }
           }
         ],
@@ -151,7 +151,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/機器學習概述.md",
+                "file": "永久筆記/人工智慧.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +161,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "機器學習概述 的反向連結"
+              "title": "人工智慧 的反向連結"
             }
           },
           {
@@ -170,12 +170,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "文獻筆記/機器學習概述.md",
+                "file": "永久筆記/人工智慧.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "機器學習概述 的對外連結"
+              "title": "人工智慧 的對外連結"
             }
           },
           {
@@ -254,11 +254,11 @@
   },
   "active": "f2af7c782f25fdb5",
   "lastOpenFiles": [
+    "文獻筆記/AI_ML_DL.md",
+    "文獻筆記/機器學習概述.md",
     "永久筆記/人工智慧.md",
     "永久筆記/有無監督如何體現在考卷上.md",
     "文獻筆記/各個算法的不同.md",
-    "文獻筆記/AI_ML_DL.md",
-    "文獻筆記/機器學習概述.md",
     "聚類問題.md",
     "回歸與分類的差異.md",
     "半監督學習的目的.md",

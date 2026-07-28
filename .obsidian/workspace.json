@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/人工智慧.md",
+                "file": "永久筆記/什麼是機器學習.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "人工智慧"
+              "title": "什麼是機器學習"
             }
           }
         ],
@@ -165,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/人工智慧.md",
+                "file": "永久筆記/什麼是機器學習.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "人工智慧 的反向連結"
+              "title": "什麼是機器學習 的反向連結"
             }
           },
           {
@@ -184,12 +184,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "永久筆記/人工智慧.md",
+                "file": "永久筆記/什麼是機器學習.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "人工智慧 的對外連結"
+              "title": "什麼是機器學習 的對外連結"
             }
           },
           {
@@ -268,9 +268,9 @@
   },
   "active": "3720d15ab09bcaab",
   "lastOpenFiles": [
+    "永久筆記/有無監督如何體現在考卷上.md",
     "永久筆記/什麼是機器學習.md",
     "永久筆記/人工智慧.md",
-    "永久筆記/有無監督如何體現在考卷上.md",
     "文獻筆記/AI_ML_DL.md",
     "文獻筆記/機器學習概述.md",
     "文獻筆記/各個算法的不同.md",

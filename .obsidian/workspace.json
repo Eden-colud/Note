@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "回歸與分類的差異.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "回歸與分類的差異"
             }
           }
         ],
@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "未命名.md",
+                "file": "回歸與分類的差異.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "未命名 的反向連結"
+              "title": "回歸與分類的差異 的反向連結"
             }
           },
           {
@@ -156,12 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "未命名.md",
+                "file": "回歸與分類的差異.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "未命名 的對外連結"
+              "title": "回歸與分類的差異 的對外連結"
             }
           },
           {
@@ -241,7 +241,7 @@
   "active": "64be60e5cde348d9",
   "lastOpenFiles": [
     "文獻筆記/機器學習概述.md",
-    "未命名.md",
+    "回歸與分類的差異.md",
     "文獻筆記/AI_ML_DL.md",
     "文獻筆記/學習方式.md",
     "永久筆記/人工智慧.md",

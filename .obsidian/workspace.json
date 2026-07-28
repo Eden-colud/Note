@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "物件導向.md",
+                "file": "機器學習概述.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 物件導向"
+              "title": "機器學習概述 的反向連結"
             }
           },
           {
@@ -156,11 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "機器學習概述.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "對外連結"
+              "title": "機器學習概述 的對外連結"
             }
           },
           {
@@ -206,7 +207,8 @@
               "title": "大綱"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",

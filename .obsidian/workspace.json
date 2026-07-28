@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法分類.md",
+                "file": "機器學習概述.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "算法分類"
+              "title": "機器學習概述"
             }
           }
         ],
@@ -201,7 +201,7 @@
   "active": "8ff0c6ddfeb4d0ac",
   "lastOpenFiles": [
     "人工智慧.md",
-    "算法分類.md",
+    "機器學習概述.md",
     "深度學習.zip",
     "Java/協議.md",
     "Java/Tree.md",

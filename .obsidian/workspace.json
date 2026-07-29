@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/人工智慧.md",
+                "file": "永久筆記/有無監督如何體現在考卷上.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "人工智慧"
+              "title": "有無監督如何體現在考卷上"
             }
           }
         ],
@@ -264,11 +264,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "3720d15ab09bcaab",
   "lastOpenFiles": [
-    "永久筆記/人工智慧.md",
-    "課程紀錄.md",
     "永久筆記/什麼是機器學習.md",
+    "課程紀錄.md",
+    "永久筆記/人工智慧.md",
     "永久筆記/有無監督如何體現在考卷上.md",
     "文獻筆記/AI_ML_DL.md",
     "文獻筆記/機器學習概述.md",

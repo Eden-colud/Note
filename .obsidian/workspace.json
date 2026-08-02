@@ -153,12 +153,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/監督學習如何體現在考卷上.md",
+                "file": "永久筆記/監督學習在其他情境的體現.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "監督學習如何體現在考卷上"
+              "title": "監督學習在其他情境的體現"
             }
           },
           {
@@ -195,12 +195,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/欠擬合與過擬合的解決.md",
+                "file": "永久筆記/監督學習在其他情境的體現.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欠擬合與過擬合的解決"
+              "title": "監督學習在其他情境的體現"
             }
           }
         ],
@@ -378,12 +378,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "1bd0bed8972fea6f",
   "lastOpenFiles": [
-    "永久筆記/數據與特徵的問題.md",
-    "永久筆記/監督學習如何體現在考卷上.md",
     "永久筆記/無監督學習和資料整理的相似.md",
+    "永久筆記/監督學習在其他情境的體現.md",
     "永久筆記/欠擬合與過擬合的解決.md",
+    "永久筆記/數據與特徵的問題.md",
     "永久筆記/測試結果如何反映擬合程度.md",
     "文獻筆記/欠擬合與過擬合.md",
     "永久筆記/什麼是機器學習.md",

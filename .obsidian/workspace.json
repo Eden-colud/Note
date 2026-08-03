@@ -195,12 +195,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/欠擬合與過擬合的原因.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欠擬合與過擬合的原因"
+              "title": "欠擬合與過擬合"
             }
           }
         ],
@@ -378,11 +378,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1bd0bed8972fea6f",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
-    "永久筆記/機器學習.md",
     "永久筆記/有無監督學習在其他情境的體現.md",
-    "永久筆記/欠擬合與過擬合的原因.md",
+    "永久筆記/擬合與特徵工程的關係.md",
+    "永久筆記/機器學習.md",
     "永久筆記/欠擬合與過擬合的解決.md",
     "永久筆記/人工智慧.md",
     "文獻筆記/欠擬合與過擬合.md",

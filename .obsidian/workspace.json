@@ -279,12 +279,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/KNN算法思想.md",
+                "file": "文獻筆記/KNN常用的距離計算方法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "KNN算法思想"
+              "title": "KNN常用的距離計算方法"
             }
           }
         ],
@@ -462,10 +462,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e70b8f24d4bf52be",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
-    "KNN算法的原理.md",
     "文獻筆記/KNN算法思想.md",
+    "KNN算法的原理.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/KNN常用的距離計算方法.md",

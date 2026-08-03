@@ -274,7 +274,7 @@
             }
           },
           {
-            "id": "cfd9204b0659b76e",
+            "id": "e70b8f24d4bf52be",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -462,7 +462,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cfd9204b0659b76e",
+  "active": "e70b8f24d4bf52be",
   "lastOpenFiles": [
     "文獻筆記/KNN算法思想.md",
     "未命名.md",

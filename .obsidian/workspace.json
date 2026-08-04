@@ -307,7 +307,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "線性回歸.md",
+                "file": "文獻筆記/線性回歸.md",
                 "mode": "source",
                 "source": false
               },
@@ -490,10 +490,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ce73b9ca23ae98b2",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
     "永久筆記/KNN思想小結.md",
-    "線性回歸.md",
+    "文獻筆記/線性回歸.md",
     "永久筆記/特徵工程的意義.md",
     "永久筆記/欠擬合與過擬合的原因.md",
     "永久筆記/欠擬合與過擬合的解決.md",

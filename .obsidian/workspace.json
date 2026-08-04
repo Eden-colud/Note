@@ -293,7 +293,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KNN思想小結.md",
+                "file": "永久筆記/KNN思想小結.md",
                 "mode": "source",
                 "source": false
               },
@@ -476,10 +476,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "64e5f736bab07cc4",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
     "文獻筆記/KNN算法思想.md",
-    "KNN思想小結.md",
+    "永久筆記/KNN思想小結.md",
     "2026-08-03.md",
     "2026-08-02.md",
     "永久筆記/特徵工程的意義.md",

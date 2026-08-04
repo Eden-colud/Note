@@ -321,7 +321,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "導數求極小值.md",
+                "file": "永久筆記/導數求極小值.md",
                 "mode": "source",
                 "source": false
               },
@@ -504,10 +504,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "626beabd029a6a46",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
     "文獻筆記/線性回歸.md",
-    "導數求極小值.md",
+    "永久筆記/導數求極小值.md",
     "永久筆記/KNN思想小結.md",
     "永久筆記/特徵工程的意義.md",
     "永久筆記/欠擬合與過擬合的原因.md",

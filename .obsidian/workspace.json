@@ -377,12 +377,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "成本函數.md",
+                "file": "文獻筆記/線性回歸.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "成本函數"
+              "title": "線性回歸"
             }
           }
         ],
@@ -562,8 +562,8 @@
   },
   "active": "757a5bff7c4f75ef",
   "lastOpenFiles": [
-    "永久筆記/函數求導數.md",
     "成本函數.md",
+    "永久筆記/函數求導數.md",
     "永久筆記/函數求極值.md",
     "永久筆記/函數求偏導.md",
     "永久筆記/機器學習.md",

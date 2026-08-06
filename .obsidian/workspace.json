@@ -419,12 +419,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "邏輯回歸.md",
+                "file": "激活函數.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "邏輯回歸"
+              "title": "激活函數"
             }
           }
         ],
@@ -604,8 +604,8 @@
   },
   "active": "3dddce2275ac01e4",
   "lastOpenFiles": [
-    "激活函數.md",
     "邏輯回歸.md",
+    "激活函數.md",
     "永久筆記/梯度下降的意義與原理.md",
     "永久筆記/特徵工程的意義.md",
     "永久筆記/函數求極值.md",

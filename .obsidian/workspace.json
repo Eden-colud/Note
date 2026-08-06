@@ -419,12 +419,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/函數求偏導.md",
+                "file": "永久筆記/梯度下降的意義與原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "函數求偏導"
+              "title": "梯度下降的意義與原理"
             }
           }
         ],
@@ -604,8 +604,8 @@
   },
   "active": "3dddce2275ac01e4",
   "lastOpenFiles": [
-    "永久筆記/函數求極值.md",
     "永久筆記/函數求導數.md",
+    "永久筆記/函數求極值.md",
     "永久筆記/函數求偏導.md",
     "永久筆記/欠擬合與過擬合的解決.md",
     "永久筆記/欠擬合與過擬合的原因.md",

@@ -461,12 +461,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "時間的分類.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "時間的分類"
             }
           }
         ],
@@ -647,7 +647,7 @@
   "active": "c934524e1445498b",
   "lastOpenFiles": [
     "2026-08-07.md",
-    "未命名.md",
+    "時間的分類.md",
     "準確率的侷限.md",
     "永久筆記/學習率帶來的影響.md",
     "永久筆記/梯度下降的意義與原理.md",

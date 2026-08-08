@@ -447,12 +447,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "買回時間.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "買回時間"
             }
           }
         ],
@@ -633,7 +633,7 @@
   "active": "60529febe9d6efe3",
   "lastOpenFiles": [
     "2026-08-08.md",
-    "未命名.md",
+    "買回時間.md",
     "文獻筆記/時間的分類.md",
     "2026-08-02.md",
     "文獻筆記/加載API.md",

@@ -447,12 +447,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/加載API.md",
+                "file": "2026-08-08.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "加載API"
+              "title": "2026-08-08"
             }
           }
         ],
@@ -630,10 +630,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf580f5c7538bec8",
+  "active": "20f1cba652bd6ddb",
   "lastOpenFiles": [
-    "2026-08-02.md",
     "文獻筆記/加載API.md",
+    "2026-08-08.md",
+    "2026-08-02.md",
     "文獻筆記/時間的分類.md",
     "永久筆記/什麼是成本函數.md",
     "2026-08-07.md",
@@ -657,7 +658,6 @@
     "永久筆記/函數求導數.md",
     "永久筆記/函數求極值.md",
     "永久筆記/函數求偏導.md",
-    "文獻筆記/線性回歸.md",
     "卡片盒筆記法",
     "永久筆記",
     "文獻筆記",

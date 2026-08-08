@@ -447,7 +447,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "買回時間.md",
+                "file": "永久筆記/買回時間.md",
                 "mode": "source",
                 "source": false
               },
@@ -461,7 +461,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "成長的痛苦線.md",
+                "file": "文獻筆記/成長的痛苦線.md",
                 "mode": "source",
                 "source": false
               },
@@ -475,12 +475,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "危機與轉機.md",
+                "file": "文獻筆記/成長的痛苦線.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "危機與轉機"
+              "title": "成長的痛苦線"
             }
           }
         ],
@@ -658,11 +658,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d1bba670721c8809",
+  "active": "bf580f5c7538bec8",
   "lastOpenFiles": [
-    "成長的痛苦線.md",
-    "買回時間.md",
-    "危機與轉機.md",
+    "永久筆記/危機與轉機.md",
+    "永久筆記/買回時間.md",
+    "文獻筆記/成長的痛苦線.md",
     "2026-08-08.md",
     "文獻筆記/時間的分類.md",
     "2026-08-02.md",

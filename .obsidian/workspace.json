@@ -1,504 +1,37 @@
 {
   "main": {
-    "id": "dfb472c244340c20",
+    "id": "c884d9475f3e59ab",
     "type": "split",
     "children": [
       {
-        "id": "d2287f9d85b7f3b6",
+        "id": "37ce52251985805b",
         "type": "tabs",
         "children": [
           {
-            "id": "ae992c39ec768f45",
+            "id": "e8829303bb4edbb6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/人工智慧.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "人工智慧"
-            }
-          },
-          {
-            "id": "8ff0c6ddfeb4d0ac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/機器學習概述.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "機器學習概述"
-            }
-          },
-          {
-            "id": "e7bbdc5391ca2957",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/機器學習概述.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "機器學習概述"
-            }
-          },
-          {
-            "id": "19cb5cffd0b67f8a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/各個算法的不同.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "各個算法的不同"
-            }
-          },
-          {
-            "id": "f2af7c782f25fdb5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/人工智慧.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "人工智慧"
-            }
-          },
-          {
-            "id": "3720d15ab09bcaab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/什麼是機器學習.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "什麼是機器學習"
-            }
-          },
-          {
-            "id": "aa0b80fb4bfe6569",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/建模流程.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "建模流程"
-            }
-          },
-          {
-            "id": "f3a402fc8b8fb2d7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/建模流程.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "建模流程"
-            }
-          },
-          {
-            "id": "e8987cbee05c1d4e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
-            }
-          },
-          {
-            "id": "40f353cae4e1e281",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
-            }
-          },
-          {
-            "id": "74836f57e746e20c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/有無監督學習在其他情境的體現.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "有無監督學習在其他情境的體現"
-            }
-          },
-          {
-            "id": "7bb2977f4d8135f9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
-            }
-          },
-          {
-            "id": "726223dbfa133266",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
-            }
-          },
-          {
-            "id": "1bd0bed8972fea6f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/建模流程.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "建模流程"
-            }
-          },
-          {
-            "id": "3fb50bdca46d3ee0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
-            }
-          },
-          {
-            "id": "740c4ef2cda36c25",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/標準化與歸一化.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "標準化與歸一化"
-            }
-          },
-          {
-            "id": "b47989aa41171947",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/KNN常用的距離計算方法.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN常用的距離計算方法"
-            }
-          },
-          {
-            "id": "824d843b4f4bf3f1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/KNN常用的距離計算方法.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN常用的距離計算方法"
-            }
-          },
-          {
-            "id": "2957cdf8feac2468",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/KNN算法思想.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN算法思想"
-            }
-          },
-          {
-            "id": "e70b8f24d4bf52be",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/KNN算法思想.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN算法思想"
-            }
-          },
-          {
-            "id": "64e5f736bab07cc4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/KNN思想小結.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN思想小結"
-            }
-          },
-          {
-            "id": "ce73b9ca23ae98b2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/線性回歸.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "線性回歸"
-            }
-          },
-          {
-            "id": "626beabd029a6a46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/函數求導數.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "函數求導數"
-            }
-          },
-          {
-            "id": "9e0282cfce82db36",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/函數求極值.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "函數求極值"
-            }
-          },
-          {
-            "id": "0e890e4353116294",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/函數求極值.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "函數求極值"
-            }
-          },
-          {
-            "id": "bfab051ab2d5ca8f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/函數求導數.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "函數求導數"
-            }
-          },
-          {
-            "id": "757a5bff7c4f75ef",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/機器學習.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "機器學習"
-            }
-          },
-          {
-            "id": "52ccbdc3db92f9ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/梯度下降的意義與原理.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "梯度下降的意義與原理"
-            }
-          },
-          {
-            "id": "473a32e4e6cfe371",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/邏輯回歸.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "邏輯回歸"
-            }
-          },
-          {
-            "id": "3dddce2275ac01e4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/梯度下降的意義與原理.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "梯度下降的意義與原理"
-            }
-          },
-          {
-            "id": "740eb6ed45389666",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-08-08.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-08-08"
-            }
-          },
-          {
-            "id": "60529febe9d6efe3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/買回時間.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "買回時間"
-            }
-          },
-          {
-            "id": "d372b99b2625d143",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/成長的痛苦線.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "成長的痛苦線"
-            }
-          },
-          {
-            "id": "d1bba670721c8809",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/危機與轉機.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "危機與轉機"
+              "title": "新分頁"
             }
           }
-        ],
-        "currentTab": 33
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "769feeeed83db3c3",
+    "id": "2ec301eff53ac199",
     "type": "split",
     "children": [
       {
-        "id": "93c4044bfd3c29a4",
+        "id": "ff731290f8779ed1",
         "type": "tabs",
         "children": [
           {
-            "id": "bf580f5c7538bec8",
+            "id": "7071cdc60f554500",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -513,13 +46,13 @@
             }
           },
           {
-            "id": "7e7a5768a53beab1",
+            "id": "3b78a1810a0f5c11",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#把時間買回來",
-                "matchingCase": true,
+                "query": "",
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -530,11 +63,14 @@
             }
           },
           {
-            "id": "93d064c2a3f251f7",
+            "id": "7ac53ebed7213c70",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "書籤"
             }
@@ -543,18 +79,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 299.5
+    "width": 300
   },
   "right": {
-    "id": "fbab07264c48c7eb",
+    "id": "89dec74938af3366",
     "type": "split",
     "children": [
       {
-        "id": "9e72d8e38620e3dd",
+        "id": "6375bacfa43fdfd0",
         "type": "tabs",
         "children": [
           {
-            "id": "f9937945169d24f0",
+            "id": "dec22dd910cb461a",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -572,7 +108,7 @@
             }
           },
           {
-            "id": "bae2377a6c373f1f",
+            "id": "85cce05e84a484b1",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -585,7 +121,7 @@
             }
           },
           {
-            "id": "2a394fd3c7ff13bc",
+            "id": "09370e1984da02f8",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -600,7 +136,7 @@
             }
           },
           {
-            "id": "e15bb1c9d66d4078",
+            "id": "f790db23a65a537b",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -614,7 +150,7 @@
             }
           },
           {
-            "id": "9fdb8256012f18c7",
+            "id": "ba9a8a92a75a0ee7",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -626,23 +162,12 @@
               "icon": "lucide-list",
               "title": "大綱"
             }
-          },
-          {
-            "id": "2289a111200b6465",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
@@ -658,57 +183,6 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf580f5c7538bec8",
-  "lastOpenFiles": [
-    "文獻筆記/時間的分類.md",
-    "文獻筆記/危機與轉機.md",
-    "文獻筆記/買回時間.md",
-    "文獻筆記/建模流程.md",
-    "文獻筆記/成長的痛苦線.md",
-    "2026-08-08.md",
-    "2026-08-02.md",
-    "文獻筆記/加載API.md",
-    "永久筆記/特徵工程的意義.md",
-    "永久筆記/什麼是成本函數.md",
-    "2026-08-07.md",
-    "2026-08-05.md",
-    "2026-08-03.md",
-    "永久筆記/學習率帶來的影響.md",
-    "永久筆記/機器學習.md",
-    "準確率的侷限.md",
-    "永久筆記/梯度下降的意義與原理.md",
-    "永久筆記/欠擬合與過擬合的原因.md",
-    "永久筆記/人工智慧.md",
-    "永久筆記/KNN思想小結.md",
-    "永久筆記/函數用線表示的規律.md",
-    "永久筆記/有無監督學習的差異.md",
-    "永久筆記/欠擬合與過擬合的解決.md",
-    "2026-08-06.md",
-    "文獻筆記/激活函數.md",
-    "文獻筆記/邏輯回歸.md",
-    "卡片盒筆記法",
-    "永久筆記",
-    "文獻筆記",
-    "未命名.base",
-    "未命名 2.canvas",
-    "未命名 1.canvas",
-    "未命名.canvas",
-    "深度學習.zip",
-    "演算法.zip",
-    "線性代數.zip",
-    "考古題分析.zip",
-    "Java.zip",
-    "計算機組織.zip",
-    "Java/等待喚醒機制.png",
-    "Java/核心概念(Concepts)/IDEA源碼成員.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/等待喚醒機制.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571735465100.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571732060388.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571655104091.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571652681276.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571905221097.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571901607504.png",
-    "Java/核心概念(Concepts)/多線程(multithreading)/assets/1571880094854.png",
-    "Untitled.canvas"
-  ]
+  "active": "e8829303bb4edbb6",
+  "lastOpenFiles": []
 }

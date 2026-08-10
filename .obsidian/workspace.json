@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "fit與transform的用途.md",
+                "file": "文獻筆記/fit與transform的用途.md",
                 "mode": "source",
                 "source": false
               },
@@ -205,9 +205,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "505dc99c912dd0ef",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "2026-08-08.md",
-    "fit與transform的用途.md"
+    "文獻筆記/fit與transform的用途.md"
   ]
 }

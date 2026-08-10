@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/fit與transform的用途.md",
+                "file": "2026-08-10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "fit與transform的用途"
+              "title": "2026-08-10"
             }
           }
         ],
@@ -205,9 +205,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "505dc99c912dd0ef",
   "lastOpenFiles": [
-    "2026-08-08.md",
-    "文獻筆記/fit與transform的用途.md"
+    "文獻筆記/fit與transform的用途.md",
+    "2026-08-10.md",
+    "2026-08-08.md"
   ]
 }

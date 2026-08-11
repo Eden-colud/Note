@@ -70,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#卡片盒筆記法  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -94,7 +94,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -205,7 +206,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "505dc99c912dd0ef",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "永久筆記/KNN思想小結.md",
     "文獻筆記/建模流程.md",

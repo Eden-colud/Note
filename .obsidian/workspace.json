@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "模型讀取圖片的細節.md",
+                "file": "文獻筆記/模型讀取圖片的細節.md",
                 "mode": "source",
                 "source": false
               },
@@ -219,10 +219,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "694b358a0682226b",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "永久筆記/梯度下降的意義與原理.md",
-    "模型讀取圖片的細節.md",
+    "文獻筆記/模型讀取圖片的細節.md",
     "永久筆記/函數求極值.md",
     "永久筆記/函數求偏導.md",
     "永久筆記/函數求導數.md",

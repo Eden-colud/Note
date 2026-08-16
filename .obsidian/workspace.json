@@ -173,7 +173,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "特徵的預處理.md",
+                "file": "永久筆記/特徵的預處理.md",
                 "mode": "source",
                 "source": false
               },
@@ -260,7 +260,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "特徵的預處理.md",
+                "file": "永久筆記/特徵的預處理.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -351,10 +351,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bcc1335244ccc22b",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "永久筆記/特徵工程的意義.md",
-    "特徵的預處理.md",
+    "永久筆記/特徵的預處理.md",
     "文獻筆記/邏輯回歸.md",
     "文獻筆記/KNN算法思想.md",
     "文獻筆記/KNN常用的距離計算方法.md",

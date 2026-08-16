@@ -149,12 +149,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/標準化.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "標準化"
+              "title": "欠擬合與過擬合"
             }
           }
         ],
@@ -236,7 +246,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026-08-08.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -311,8 +321,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -327,8 +336,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e1bca64e4de8e5a6",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/方法的意義.md",
+    "文獻筆記/三種算法與三個問題.md",
+    "文獻筆記/欠擬合與過擬合.md",
+    "文獻筆記/標準化.md",
     "文獻筆記/幾種特殊的矩陣.md",
     "文獻筆記/買回時間.md",
     "文獻筆記/范數.md",
@@ -350,10 +363,6 @@
     "永久筆記/什麼是成本函數.md",
     "2026-08-16.md",
     "文獻筆記/fit與transform的用途.md",
-    "永久筆記/函數求導數.md",
-    "永久筆記/函數求偏導.md",
-    "永久筆記/函數求極值.md",
-    "文獻筆記/三種算法與三個問題.md",
-    "永久筆記/有無監督學習的差異.md"
+    "永久筆記/函數求導數.md"
   ]
 }

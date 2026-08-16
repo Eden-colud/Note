@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "文獻筆記/fit與transform的用途.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "fit與transform的用途"
             }
           }
         ],
@@ -235,9 +235,11 @@
   },
   "active": "497211c8b457d8ae",
   "lastOpenFiles": [
-    "永久筆記/測試集的特徵處理能先於切分嗎.md",
-    "未命名.md",
     "文獻筆記/模型讀取圖片的細節.md",
+    "文獻筆記/標準化與歸一化.md",
+    "文獻筆記/線性回歸.md",
+    "未命名.md",
+    "永久筆記/測試集的特徵處理能先於切分嗎.md",
     "2026-08-15.md",
     "2026-08-08.md",
     "2026-08-10.md",

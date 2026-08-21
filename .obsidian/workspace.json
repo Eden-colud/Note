@@ -219,12 +219,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/KNN算法.md",
+                "file": "文獻筆記/KNN常用的距離計算方法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "KNN算法"
+              "title": "KNN常用的距離計算方法"
             }
           }
         ],
@@ -397,8 +397,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "22b06e06eedf815f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/KNN算法.md",
     "文獻筆記/KNN常用的距離計算方法.md",
     "文獻筆記/邏輯回歸.md",
     "文獻筆記/激活函數.md",
@@ -416,7 +417,6 @@
     "文獻筆記/幾種特殊的矩陣.md",
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/特徵輸入必是二維.md",
-    "文獻筆記/KNN算法.md",
     "永久筆記/KNN思想小結.md",
     "永久筆記/函數圖形的規律.md",
     "永久筆記/函數求導數.md",

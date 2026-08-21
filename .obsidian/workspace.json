@@ -219,12 +219,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/KNN常用的距離計算方法.md",
+                "file": "文獻筆記/模型評估標準.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "KNN常用的距離計算方法"
+              "title": "模型評估標準"
             }
           }
         ],
@@ -399,8 +399,8 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "文獻筆記/KNN算法.md",
     "文獻筆記/KNN常用的距離計算方法.md",
+    "文獻筆記/KNN算法.md",
     "文獻筆記/邏輯回歸.md",
     "文獻筆記/激活函數.md",
     "文獻筆記/歸一化.md",

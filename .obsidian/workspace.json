@@ -219,12 +219,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/交叉驗證與網格搜索.md",
+                "file": "文獻筆記/KNN算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "交叉驗證與網格搜索"
+              "title": "KNN算法"
             }
           }
         ],
@@ -397,8 +397,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "22b06e06eedf815f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/交叉驗證與網格搜索.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/歸一化.md",
     "文獻筆記/KNN常用的距離計算方法.md",
@@ -423,7 +424,6 @@
     "文獻筆記/成長的痛苦線.md",
     "文獻筆記/危機與轉機.md",
     "永久筆記/優化器的共通點與意義.md",
-    "文獻筆記/正規方程法.md",
-    "文獻筆記/邏輯回歸.md"
+    "文獻筆記/正規方程法.md"
   ]
 }

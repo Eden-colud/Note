@@ -219,12 +219,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "欠擬合的實例.md",
+                "file": "欠擬合與過擬合的實例.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欠擬合的實例"
+              "title": "欠擬合與過擬合的實例"
             }
           }
         ],
@@ -400,7 +400,7 @@
   "active": "22b06e06eedf815f",
   "lastOpenFiles": [
     "永久筆記/欠擬合與過擬合的原因與解決.md",
-    "欠擬合的實例.md",
+    "欠擬合與過擬合的實例.md",
     "文獻筆記/線性回歸.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/特徵輸入必是二維.md",

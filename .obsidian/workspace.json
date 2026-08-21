@@ -191,7 +191,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "評估標準.md",
+                "file": "文獻筆記/評估標準.md",
                 "mode": "source",
                 "source": false
               },
@@ -369,10 +369,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f060b92f50568a43",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/模型讀取圖片的細節.md",
+    "文獻筆記/評估標準.md",
     "永久筆記/KNN思想小結.md",
-    "評估標準.md",
     "永久筆記/優化器的共通點與意義.md",
     "永久筆記/模型評估.md",
     "永久筆記/模型預測.md",
@@ -395,7 +396,6 @@
     "永久筆記/函數求導數.md",
     "永久筆記/特徵工程.md",
     "永久筆記/有無監督學習的差異.md",
-    "永久筆記/數據載入.md",
-    "文獻筆記/建模流程.md"
+    "永久筆記/數據載入.md"
   ]
 }

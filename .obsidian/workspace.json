@@ -219,12 +219,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/欠擬合與過擬合.md",
+                "file": "文獻筆記/成本函數.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欠擬合與過擬合"
+              "title": "成本函數"
             }
           }
         ],
@@ -306,7 +306,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026-08-16.md",
+                "file": "文獻筆記/成本函數.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -381,8 +381,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -399,12 +398,13 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "永久筆記/模型評估.md",
-    "文獻筆記/交叉驗證與網格搜索.md",
-    "文獻筆記/正規方程法.md",
+    "文獻筆記/成長的痛苦線.md",
     "文獻筆記/成本函數.md",
     "文獻筆記/危機與轉機.md",
+    "文獻筆記/交叉驗證與網格搜索.md",
+    "文獻筆記/正規方程法.md",
     "文獻筆記/欠擬合與過擬合.md",
+    "永久筆記/模型評估.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/邏輯回歸.md",
     "永久筆記/函數圖形的規律.md",
@@ -423,7 +423,6 @@
     "文獻筆記/幾種特殊的矩陣.md",
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/特徵輸入必是二維.md",
-    "文獻筆記/范數.md",
-    "文獻筆記/線性回歸.md"
+    "文獻筆記/范數.md"
   ]
 }

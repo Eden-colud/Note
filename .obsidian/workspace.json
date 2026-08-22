@@ -247,7 +247,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "條件機率與聯合機率.md",
+                "file": "文獻筆記/條件機率與聯合機率.md",
                 "mode": "source",
                 "source": false
               },
@@ -334,7 +334,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "條件機率與聯合機率.md",
+                "file": "文獻筆記/條件機率與聯合機率.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -424,10 +424,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b769290de778bfed",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/正則化.md",
-    "條件機率與聯合機率.md",
+    "文獻筆記/條件機率與聯合機率.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/正規方程法.md",
     "文獻筆記/邏輯回歸.md",

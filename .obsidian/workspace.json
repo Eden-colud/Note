@@ -261,7 +261,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/未命名.md",
+                "file": "未命名.md",
                 "mode": "source",
                 "source": false
               },
@@ -348,7 +348,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/未命名.md",
+                "file": "未命名.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -423,7 +423,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -438,10 +439,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "ca562bb428fc3016",
   "lastOpenFiles": [
     "文獻筆記/條件機率與聯合機率.md",
-    "文獻筆記/未命名.md",
+    "未命名.md",
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/正則化.md",
     "文獻筆記/KNN算法.md",

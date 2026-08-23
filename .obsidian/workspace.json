@@ -261,7 +261,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "極大似然估計.md",
+                "file": "文獻筆記/極大似然估計.md",
                 "mode": "source",
                 "source": false
               },
@@ -348,7 +348,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "極大似然估計.md",
+                "file": "文獻筆記/極大似然估計.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -439,14 +439,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "ca562bb428fc3016",
   "lastOpenFiles": [
+    "文獻筆記/條件機率與聯合機率.md",
+    "文獻筆記/極大似然估計.md",
     "文獻筆記/成本函數_線性回歸.md",
     "文獻筆記/建模流程.md",
-    "極大似然估計.md",
     "永久筆記/機器學習.md",
     "文獻筆記/學習率.md",
-    "文獻筆記/條件機率與聯合機率.md",
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/正則化.md",
     "文獻筆記/KNN算法.md",

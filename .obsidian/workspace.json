@@ -289,12 +289,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ROC指標與AUC曲線.md",
+                "file": "ROC曲線與AUC指標.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ROC指標與AUC曲線"
+              "title": "ROC曲線與AUC指標"
             }
           }
         ],
@@ -376,7 +376,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ROC指標與AUC曲線.md",
+                "file": "ROC曲線與AUC指標.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -470,7 +470,7 @@
   "active": "83c5eccc7d46e1b0",
   "lastOpenFiles": [
     "文獻筆記/混淆矩陣.md",
-    "ROC指標與AUC曲線.md",
+    "ROC曲線與AUC指標.md",
     "文獻筆記/極大似然估計.md",
     "文獻筆記/邏輯回歸.md",
     "文獻筆記/買回時間.md",

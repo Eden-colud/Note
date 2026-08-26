@@ -370,8 +370,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -482,7 +481,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "080412ad5db0c274",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/成長的痛苦線.md",

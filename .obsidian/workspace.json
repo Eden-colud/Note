@@ -345,7 +345,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "如何調整量綱.md",
+                "file": "文獻筆記/如何調整量綱.md",
                 "mode": "source",
                 "source": false
               },
@@ -432,7 +432,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "如何調整量綱.md",
+                "file": "文獻筆記/如何調整量綱.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -525,10 +525,10 @@
   },
   "active": "3432e37e82590f5e",
   "lastOpenFiles": [
-    "文獻筆記/歸一化.md",
-    "如何調整量綱.md",
-    "文獻筆記/建模流程.md",
     "文獻筆記/標準化.md",
+    "文獻筆記/歸一化.md",
+    "文獻筆記/如何調整量綱.md",
+    "文獻筆記/建模流程.md",
     "文獻筆記/混淆矩陣.md",
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/范數.md",

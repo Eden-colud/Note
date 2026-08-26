@@ -359,12 +359,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/ROC曲線與AUC指標.md",
+                "file": "永久筆記/優化器的共通點.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ROC曲線與AUC指標"
+              "title": "優化器的共通點"
             }
           }
         ],
@@ -446,7 +446,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/ROC曲線與AUC指標.md",
+                "file": "永久筆記/優化器的共通點.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -538,6 +538,7 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/學習率.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/邏輯回歸.md",
@@ -562,7 +563,6 @@
     "文獻筆記/欠擬合與過擬合.md",
     "永久筆記/用微分求成本函數的斜率.md",
     "永久筆記/欠擬合與過擬合的原因與解決.md",
-    "永久筆記/不適合用準確率評估的算法.md",
-    "永久筆記/為何不直接刪除雜訊.md"
+    "永久筆記/不適合用準確率評估的算法.md"
   ]
 }

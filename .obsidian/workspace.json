@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "能量與獲利的天秤.md",
+                "file": "文獻筆記/能量與獲利的天秤.md",
                 "mode": "source",
                 "source": false
               },
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "能量與獲利的天秤.md",
+                "file": "文獻筆記/能量與獲利的天秤.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,9 +189,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a89edfbbbf7f10fd",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "能量與獲利的天秤.md",
+    "文獻筆記/能量與獲利的天秤.md",
     "永久筆記/不適合用準確率評估的算法.md",
     "文獻筆記/正則化.md",
     "文獻筆記/成本函數.md",

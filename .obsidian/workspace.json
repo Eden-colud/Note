@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/不適合用準確率評估的算法.md",
+                "file": "永久筆記/有無監督學習的差異.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "不適合用準確率評估的算法"
+              "title": "有無監督學習的差異"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/不適合用準確率評估的算法.md",
+                "file": "永久筆記/有無監督學習的差異.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -206,6 +206,7 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "永久筆記/為何不直接刪除雜訊.md",
     "永久筆記/欠擬合與過擬合的原因與解決.md",
     "永久筆記/不適合用準確率評估的算法.md",
     "永久筆記/機器學習.md",
@@ -230,7 +231,6 @@
     "文獻筆記/交叉驗證與網格搜索.md",
     "文獻筆記/正規方程法.md",
     "文獻筆記/幾種特殊的矩陣.md",
-    "文獻筆記/混淆矩陣.md",
-    "文獻筆記/梯度下降.md"
+    "文獻筆記/混淆矩陣.md"
   ]
 }

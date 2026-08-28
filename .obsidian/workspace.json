@@ -69,26 +69,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/KNN.md",
+                "file": "永久筆記/不適合用準確率評估的算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "KNN"
-            }
-          },
-          {
-            "id": "8be5170fbd0c21d1",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "關聯圖檢視"
+              "title": "不適合用準確率評估的算法"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -166,6 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "永久筆記/不適合用準確率評估的算法.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -255,22 +246,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8be5170fbd0c21d1",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "永久筆記/欠擬合與過擬合的原因與解決.md",
+    "永久筆記/交叉驗證.md",
+    "永久筆記/有無監督學習的差異.md",
+    "永久筆記/函數圖形的規律.md",
     "永久筆記/為何不直接刪除雜訊.md",
-    "永久筆記/窮舉法.md",
+    "文獻筆記/特徵的預處理.md",
+    "永久筆記/特徵工程的意義.md",
+    "永久筆記/機器學習.md",
     "永久筆記/K值帶來的影響.md",
     "永久筆記/KNN.md",
-    "永久筆記/機器學習.md",
+    "永久筆記/窮舉法.md",
     "文獻筆記/交叉驗證與網格搜索.md",
-    "永久筆記/交叉驗證.md",
     "永久筆記/優化器.md",
-    "永久筆記/特徵工程的意義.md",
-    "永久筆記/有無監督學習的差異.md",
     "永久筆記/不適合用準確率評估的算法.md",
-    "永久筆記/欠擬合與過擬合的原因與解決.md",
     "文獻筆記/KNN算法.md",
-    "永久筆記/函數圖形的規律.md",
     "文獻筆記/線性回歸.md",
     "永久筆記/特徵的預處理.md",
     "永久筆記與文獻筆記的差異.md",
@@ -278,7 +270,6 @@
     "未命名.canvas",
     "文獻筆記/混淆矩陣.md",
     "文獻筆記/矩陣乘法的陷阱.md",
-    "文獻筆記/特徵的預處理.md",
     "文獻筆記/范數.md",
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/有無監督學習與三種問題.md",

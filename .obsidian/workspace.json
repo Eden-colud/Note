@@ -83,7 +83,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "交叉驗證.md",
+                "file": "永久筆記/交叉驗證.md",
                 "mode": "source",
                 "source": false
               },
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "交叉驗證.md",
+                "file": "永久筆記/交叉驗證.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -263,7 +263,7 @@
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/交叉驗證與網格搜索.md",
-    "交叉驗證.md",
+    "永久筆記/交叉驗證.md",
     "永久筆記/KNN.md",
     "永久筆記/窮舉法.md",
     "永久筆記/K值帶來的影響.md",

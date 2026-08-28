@@ -34,9 +34,23 @@
               "icon": "lucide-file",
               "title": "機器學習"
             }
+          },
+          {
+            "id": "535ac58bf59ad0df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "永久筆記與文獻筆記的差異.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "永久筆記與文獻筆記的差異"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -114,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "永久筆記與文獻筆記的差異.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,8 +218,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "535ac58bf59ad0df",
   "lastOpenFiles": [
+    "永久筆記/機器學習.md",
+    "永久筆記與文獻筆記的差異.md",
     "文獻筆記/梯度下降.md",
     "未命名.canvas",
     "文獻筆記/混淆矩陣.md",
@@ -220,7 +236,6 @@
     "文獻筆記/極大似然估計.md",
     "永久筆記/特徵的預處理.md",
     "永久筆記/特徵工程的意義.md",
-    "永久筆記/機器學習.md",
     "永久筆記/為何不直接刪除雜訊.md",
     "永久筆記/優化器.md",
     "文獻筆記/線性回歸.md",

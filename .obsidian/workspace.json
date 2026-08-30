@@ -67,10 +67,14 @@
             "id": "1e039f6eb4e13332",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "關聯圖檢視"
+              "type": "markdown",
+              "state": {
+                "file": "文獻筆記/有效率地找出w與b.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "有效率地找出w與b"
             }
           }
         ],
@@ -152,6 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "文獻筆記/有效率地找出w與b.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -243,6 +248,9 @@
   },
   "active": "1e039f6eb4e13332",
   "lastOpenFiles": [
+    "永久筆記/線性回歸.md",
+    "文獻筆記/有效率地找出w與b.md",
+    "文獻筆記/成本函數.md",
     "永久筆記/極大似然估計.md",
     "文獻筆記/混淆矩陣.md",
     "永久筆記/邏輯回歸.md",
@@ -250,9 +258,7 @@
     "文獻筆記/正則化.md",
     "文獻筆記/范數.md",
     "永久筆記/優化器的共通點.md",
-    "文獻筆記/有效率地找出w與b.md",
     "文獻筆記/欠擬合與過擬合.md",
-    "永久筆記/線性回歸.md",
     "永久筆記/機器學習.md",
     "永久筆記與文獻筆記的差異.md",
     "文獻筆記/學習率.md",
@@ -268,7 +274,6 @@
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/錢與時間：誰才是籌碼.md",
     "文獻筆記/KNN常用的距離計算方法.md",
-    "永久筆記/交叉驗證.md",
     "未命名.canvas"
   ]
 }

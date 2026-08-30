@@ -58,16 +58,7 @@
                 "file": "文獻筆記/混淆矩陣.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "backlinks": false
               },
               "icon": "lucide-file",
               "title": "混淆矩陣"
@@ -75,6 +66,31 @@
           }
         ],
         "currentTab": 3
+      },
+      {
+        "id": "e353043a528af974",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "34d4968d5067de43",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "文獻筆記/混淆矩陣.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向連結"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -243,7 +259,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cc10e186fd69443c",
+  "active": "34d4968d5067de43",
   "lastOpenFiles": [
     "文獻筆記/ROC曲線與AUC指標.md",
     "永久筆記/機器學習.md",

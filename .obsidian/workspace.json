@@ -67,10 +67,14 @@
             "id": "1e039f6eb4e13332",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "關聯圖檢視"
+              "type": "markdown",
+              "state": {
+                "file": "文獻筆記/邏輯回歸.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "邏輯回歸"
             }
           }
         ],
@@ -152,6 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "文獻筆記/邏輯回歸.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -241,7 +246,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1e039f6eb4e13332",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/準確率.md",
     "文獻筆記/學習率.md",

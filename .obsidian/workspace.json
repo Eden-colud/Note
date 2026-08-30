@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/優化器的共通點.md",
+                "file": "文獻筆記/邏輯回歸.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "優化器的共通點"
+              "title": "邏輯回歸"
             }
           }
         ],
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/優化器的共通點.md",
+                "file": "文獻筆記/邏輯回歸.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,11 +246,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1e039f6eb4e13332",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "文獻筆記/有效率地找出合適的權重與偏置.md",
     "永久筆記/線性回歸.md",
     "文獻筆記/邏輯回歸.md",
+    "永久筆記/優化器的共通點.md",
+    "文獻筆記/有效率地找出合適的權重與偏置.md",
     "文獻筆記/準確率.md",
     "文獻筆記/學習率.md",
     "文獻筆記/極大似然估計.md",
@@ -259,7 +260,6 @@
     "永久筆記/函數圖形的規律.md",
     "永久筆記/K值帶來的影響.md",
     "永久筆記/KNN算法.md",
-    "永久筆記/優化器的共通點.md",
     "永久筆記/窮舉法.md",
     "文獻筆記/幾種特殊的矩陣.md",
     "文獻筆記/條件機率與聯合機率.md",

@@ -4,102 +4,63 @@
     "type": "split",
     "children": [
       {
-        "id": "0aae4f7c5487f632",
-        "type": "split",
+        "id": "698fff870d6b3e7e",
+        "type": "tabs",
         "children": [
           {
-            "id": "698fff870d6b3e7e",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "3fcd97cb508b7b58",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "文獻筆記/能量與獲利的天秤.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "能量與獲利的天秤"
-                }
+            "id": "3fcd97cb508b7b58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "文獻筆記/能量與獲利的天秤.md",
+                "mode": "source",
+                "source": false
               },
-              {
-                "id": "8bd98493cf498615",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "永久筆記/機器學習.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "機器學習"
-                }
-              },
-              {
-                "id": "535ac58bf59ad0df",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "永久筆記/KNN算法.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "KNN算法"
-                }
-              },
-              {
-                "id": "cc10e186fd69443c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "文獻筆記/學習率.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "學習率"
-                },
-                "group": "656e14a4071d7d7d"
-              }
-            ],
-            "currentTab": 3
+              "icon": "lucide-file",
+              "title": "能量與獲利的天秤"
+            }
           },
           {
-            "id": "d80e37a4e6730251",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "548a3d68f1ee242d",
-                "type": "leaf",
-                "state": {
-                  "type": "backlink",
-                  "state": {
-                    "file": "文獻筆記/學習率.md",
-                    "collapseAll": false,
-                    "extraContext": false,
-                    "sortOrder": "alphabetical",
-                    "showSearch": false,
-                    "searchQuery": "",
-                    "backlinkCollapsed": false,
-                    "unlinkedCollapsed": true
-                  },
-                  "icon": "links-coming-in",
-                  "title": "學習率 的反向連結"
-                },
-                "group": "656e14a4071d7d7d"
-              }
-            ]
+            "id": "8bd98493cf498615",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "永久筆記/機器學習.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "機器學習"
+            }
+          },
+          {
+            "id": "535ac58bf59ad0df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "永久筆記/KNN算法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "KNN算法"
+            }
+          },
+          {
+            "id": "cc10e186fd69443c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "關聯圖檢視"
+            }
           }
         ],
-        "direction": "horizontal"
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -177,7 +138,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/學習率.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -268,8 +228,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "548a3d68f1ee242d",
+  "active": "cc10e186fd69443c",
   "lastOpenFiles": [
+    "文獻筆記/學習率.md",
     "文獻筆記/有效率地找出w與b.md",
     "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/混淆矩陣.md",
@@ -288,7 +249,6 @@
     "永久筆記/優化器的共通點.md",
     "文獻筆記/欠擬合與過擬合.md",
     "永久筆記與文獻筆記的差異.md",
-    "文獻筆記/學習率.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/準確率.md",
     "永久筆記/函數圖形的規律.md",

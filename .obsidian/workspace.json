@@ -62,19 +62,9 @@
               "icon": "lucide-file",
               "title": "交叉驗證與網格搜索"
             }
-          },
-          {
-            "id": "1e039f6eb4e13332",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "關聯圖檢視"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -136,8 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 246.16668701171875
   },
   "right": {
     "id": "89dec74938af3366",
@@ -153,6 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "文獻筆記/交叉驗證與網格搜索.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -243,7 +233,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1e039f6eb4e13332",
+  "active": "cc10e186fd69443c",
   "lastOpenFiles": [
     "文獻筆記/正則化.md",
     "文獻筆記/有效率地找出w與b.md",

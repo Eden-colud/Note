@@ -4,77 +4,102 @@
     "type": "split",
     "children": [
       {
-        "id": "698fff870d6b3e7e",
-        "type": "tabs",
+        "id": "0aae4f7c5487f632",
+        "type": "split",
         "children": [
           {
-            "id": "3fcd97cb508b7b58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/能量與獲利的天秤.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "能量與獲利的天秤"
-            }
-          },
-          {
-            "id": "8bd98493cf498615",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/機器學習.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "機器學習"
-            }
-          },
-          {
-            "id": "535ac58bf59ad0df",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/KNN算法.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KNN算法"
-            }
-          },
-          {
-            "id": "cc10e186fd69443c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/ROC曲線與AUC指標.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": true,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+            "id": "698fff870d6b3e7e",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "3fcd97cb508b7b58",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "文獻筆記/能量與獲利的天秤.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "能量與獲利的天秤"
                 }
               },
-              "icon": "lucide-file",
-              "title": "ROC曲線與AUC指標"
-            }
+              {
+                "id": "8bd98493cf498615",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "永久筆記/機器學習.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "機器學習"
+                }
+              },
+              {
+                "id": "535ac58bf59ad0df",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "永久筆記/KNN算法.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "KNN算法"
+                }
+              },
+              {
+                "id": "cc10e186fd69443c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "文獻筆記/學習率.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "學習率"
+                },
+                "group": "656e14a4071d7d7d"
+              }
+            ],
+            "currentTab": 3
+          },
+          {
+            "id": "d80e37a4e6730251",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "548a3d68f1ee242d",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "文獻筆記/學習率.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "學習率 的反向連結"
+                },
+                "group": "656e14a4071d7d7d"
+              }
+            ]
           }
         ],
-        "currentTab": 3
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -152,7 +177,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/ROC曲線與AUC指標.md",
+                "file": "文獻筆記/學習率.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -243,10 +268,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cc10e186fd69443c",
+  "active": "548a3d68f1ee242d",
   "lastOpenFiles": [
-    "文獻筆記/混淆矩陣.md",
+    "文獻筆記/有效率地找出w與b.md",
     "文獻筆記/ROC曲線與AUC指標.md",
+    "文獻筆記/混淆矩陣.md",
     "永久筆記/機器學習.md",
     "永久筆記/KNN算法.md",
     "永久筆記/交叉驗證.md",
@@ -257,7 +283,6 @@
     "永久筆記/線性回歸.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "文獻筆記/正則化.md",
-    "文獻筆記/有效率地找出w與b.md",
     "文獻筆記/成本函數.md",
     "文獻筆記/范數.md",
     "永久筆記/優化器的共通點.md",

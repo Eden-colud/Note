@@ -55,13 +55,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/混淆矩陣.md",
+                "file": "文獻筆記/ROC曲線與AUC指標.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": true,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "混淆矩陣"
+              "title": "ROC曲線與AUC指標"
             }
           }
         ],
@@ -143,7 +152,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/混淆矩陣.md",
+                "file": "文獻筆記/ROC曲線與AUC指標.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -236,6 +245,7 @@
   },
   "active": "cc10e186fd69443c",
   "lastOpenFiles": [
+    "文獻筆記/混淆矩陣.md",
     "文獻筆記/ROC曲線與AUC指標.md",
     "永久筆記/機器學習.md",
     "永久筆記/KNN算法.md",
@@ -249,7 +259,6 @@
     "文獻筆記/正則化.md",
     "文獻筆記/有效率地找出w與b.md",
     "文獻筆記/成本函數.md",
-    "文獻筆記/混淆矩陣.md",
     "文獻筆記/范數.md",
     "永久筆記/優化器的共通點.md",
     "文獻筆記/欠擬合與過擬合.md",

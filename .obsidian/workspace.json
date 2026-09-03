@@ -69,7 +69,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "決策樹.md",
+                "file": "永久筆記/決策樹.md",
                 "mode": "source",
                 "source": false
               },
@@ -83,7 +83,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "決策樹.md",
+                "file": "永久筆記/決策樹.md",
                 "mode": "source",
                 "source": false
               },
@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "決策樹.md",
+                "file": "永久筆記/剪枝.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "決策樹"
+              "title": "剪枝"
             }
           }
         ],
@@ -275,11 +275,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a5be0a418b729f3f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "特徵商.md",
-    "決策樹.md",
-    "剪枝.md",
+    "永久筆記/特徵商.md",
+    "永久筆記/決策樹.md",
+    "永久筆記/剪枝.md",
     "文獻筆記/正則化.md",
     "永久筆記/為何不直接刪除雜訊.md",
     "文獻筆記/范數.md",

@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/K值帶來的影響.md",
+                "file": "永久筆記/決策樹.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "K值帶來的影響"
+              "title": "決策樹"
             }
           }
         ],
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/K值帶來的影響.md",
+                "file": "永久筆記/決策樹.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,7 +203,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2026-08-08.md",
+                "file": "永久筆記/決策樹.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -255,7 +255,8 @@
               "title": "大綱"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -274,8 +275,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a5be0a418b729f3f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "永久筆記/K值帶來的影響.md",
     "永久筆記/機器學習.md",
     "永久筆記/線性回歸.md",
     "永久筆記/窮舉法.md",
@@ -301,7 +303,6 @@
     "文獻筆記/范數.md",
     "永久筆記/二元交叉商.md",
     "文獻筆記/成本函數.md",
-    "永久筆記/KNN算法.md",
     "未命名.canvas"
   ]
 }

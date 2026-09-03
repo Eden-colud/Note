@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/矩陣乘法的陷阱.md",
+                "file": "文獻筆記/ROC曲線與AUC指標.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "矩陣乘法的陷阱"
+              "title": "ROC曲線與AUC指標"
             }
           }
         ],
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/矩陣乘法的陷阱.md",
+                "file": "文獻筆記/ROC曲線與AUC指標.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,7 +203,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "文獻筆記/矩陣乘法的陷阱.md",
+                "file": "文獻筆記/ROC曲線與AUC指標.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -275,20 +275,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "a5be0a418b729f3f",
   "lastOpenFiles": [
+    "文獻筆記/KNN常用的距離計算方法.md",
+    "文獻筆記/錢與時間：誰才是籌碼.md",
+    "文獻筆記/學習率.md",
+    "文獻筆記/準確率.md",
+    "文獻筆記/幾種特殊的矩陣.md",
+    "文獻筆記/買回時間.md",
+    "文獻筆記/混淆矩陣.md",
+    "文獻筆記/梯度下降.md",
+    "文獻筆記/矩陣乘法的陷阱.md",
+    "文獻筆記/能量與獲利的天秤.md",
+    "文獻筆記/條件機率與聯合機率.md",
     "文獻筆記/特徵的預處理.md",
     "文獻筆記/范數.md",
     "永久筆記/二元交叉商.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/成本函數.md",
     "永久筆記/剪枝.md",
-    "文獻筆記/混淆矩陣.md",
-    "文獻筆記/幾種特殊的矩陣.md",
-    "文獻筆記/梯度下降.md",
-    "文獻筆記/條件機率與聯合機率.md",
-    "文獻筆記/能量與獲利的天秤.md",
-    "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/建模流程.md",
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/交叉驗證與網格搜索.md",
@@ -298,11 +303,6 @@
     "永久筆記/線性回歸.md",
     "永久筆記/窮舉法.md",
     "永久筆記/梯度下降v.s.正則方程法.md",
-    "永久筆記/特徵商.md",
-    "永久筆記/特徵工程的意義.md",
-    "永久筆記/為何不直接刪除雜訊.md",
-    "永久筆記/函數圖形的規律.md",
-    "永久筆記/決策樹.md",
     "未命名.canvas"
   ]
 }

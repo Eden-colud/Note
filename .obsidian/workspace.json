@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/特徵工程的意義.md",
+                "file": "永久筆記/為何不直接刪除雜訊.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "特徵工程的意義"
+              "title": "為何不直接刪除雜訊"
             }
           }
         ],
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/特徵工程的意義.md",
+                "file": "永久筆記/為何不直接刪除雜訊.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,7 +203,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "永久筆記/特徵工程的意義.md",
+                "file": "永久筆記/為何不直接刪除雜訊.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -277,6 +277,8 @@
   },
   "active": "a5be0a418b729f3f",
   "lastOpenFiles": [
+    "永久筆記/特徵工程的意義.md",
+    "永久筆記/特徵商.md",
     "永久筆記/為何不直接刪除雜訊.md",
     "永久筆記/函數圖形的規律.md",
     "永久筆記/決策樹.md",
@@ -289,10 +291,8 @@
     "永久筆記/窮舉法.md",
     "永久筆記/梯度下降v.s.正則方程法.md",
     "永久筆記/剪枝.md",
-    "永久筆記/特徵商.md",
     "文獻筆記/正則化.md",
     "文獻筆記/欠擬合與過擬合.md",
-    "永久筆記/特徵工程的意義.md",
     "文獻筆記/梯度下降.md",
     "永久筆記/邏輯回歸.md",
     "文獻筆記/建模流程.md",

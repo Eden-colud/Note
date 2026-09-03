@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/為何不直接刪除雜訊.md",
+                "file": "永久筆記/交叉驗證.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "為何不直接刪除雜訊"
+              "title": "交叉驗證"
             }
           }
         ],
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/為何不直接刪除雜訊.md",
+                "file": "永久筆記/交叉驗證.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,7 +203,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "永久筆記/為何不直接刪除雜訊.md",
+                "file": "永久筆記/交叉驗證.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -275,22 +275,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a5be0a418b729f3f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "永久筆記/特徵工程的意義.md",
-    "永久筆記/特徵商.md",
+    "永久筆記/窮舉法.md",
+    "永久筆記/線性回歸.md",
+    "永久筆記/梯度下降v.s.正則方程法.md",
+    "永久筆記/剪枝.md",
     "永久筆記/為何不直接刪除雜訊.md",
     "永久筆記/函數圖形的規律.md",
+    "永久筆記/特徵商.md",
+    "永久筆記/特徵工程的意義.md",
     "永久筆記/決策樹.md",
     "永久筆記/有無監督學習的差異.md",
     "永久筆記/交叉驗證.md",
     "永久筆記/二元交叉商.md",
     "永久筆記/K值帶來的影響.md",
     "永久筆記/機器學習.md",
-    "永久筆記/線性回歸.md",
-    "永久筆記/窮舉法.md",
-    "永久筆記/梯度下降v.s.正則方程法.md",
-    "永久筆記/剪枝.md",
     "文獻筆記/正則化.md",
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/梯度下降.md",

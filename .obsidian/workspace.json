@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/二元交叉商.md",
+                "file": "決策樹.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "二元交叉商"
+              "title": "決策樹"
             }
           }
         ],
@@ -249,9 +249,9 @@
   },
   "active": "9c13e57a27f8ef27",
   "lastOpenFiles": [
+    "永久筆記/二元交叉商.md",
     "文獻筆記/成本函數.md",
     "決策樹.md",
-    "永久筆記/二元交叉商.md",
     "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/學習率.md",
     "文獻筆記/有效率地找出w與b.md",

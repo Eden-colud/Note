@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/剪枝.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "剪枝"
+              "title": "欠擬合與過擬合"
             }
           }
         ],
@@ -275,10 +275,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "a5be0a418b729f3f",
   "lastOpenFiles": [
-    "永久筆記/特徵商.md",
     "永久筆記/決策樹.md",
+    "永久筆記/特徵商.md",
     "永久筆記/剪枝.md",
     "文獻筆記/正則化.md",
     "永久筆記/為何不直接刪除雜訊.md",

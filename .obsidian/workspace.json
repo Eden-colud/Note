@@ -140,7 +140,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#算法",
+                "query": "tag:#訓練目標",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -164,7 +164,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -274,7 +275,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a5be0a418b729f3f",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "文獻筆記/有無監督學習與三種問題.md",
     "永久筆記/有無監督學習的差異.md",

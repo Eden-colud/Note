@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "文獻筆記/成本函數.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "機器學習"
+              "title": "成本函數"
             }
           }
         ],
@@ -185,7 +185,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "文獻筆記/成本函數.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,7 +204,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "文獻筆記/成本函數.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -275,11 +275,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3b78a1810a0f5c11",
+  "active": "a5be0a418b729f3f",
   "lastOpenFiles": [
+    "永久筆記/二元交叉商.md",
+    "永久筆記/機器學習.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "永久筆記/有無監督學習的差異.md",
-    "永久筆記/二元交叉商.md",
     "永久筆記/交叉驗證.md",
     "永久筆記/決策樹.md",
     "永久筆記/函數圖形的規律.md",
@@ -302,7 +303,6 @@
     "文獻筆記/條件機率與聯合機率.md",
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/能量與獲利的天秤.md",
-    "文獻筆記/幾種特殊的矩陣.md",
     "未命名.canvas"
   ]
 }

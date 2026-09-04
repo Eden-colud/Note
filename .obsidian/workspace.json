@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "文獻筆記/交叉驗證與網格搜索.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "機器學習"
+              "title": "交叉驗證與網格搜索"
             }
           }
         ],
@@ -140,7 +140,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#擬合問題  ",
+                "query": "tag:#算法",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -203,7 +203,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "永久筆記/機器學習.md",
+                "file": "文獻筆記/交叉驗證與網格搜索.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -277,8 +277,12 @@
   },
   "active": "a5be0a418b729f3f",
   "lastOpenFiles": [
-    "永久筆記/決策樹.md",
+    "文獻筆記/成本函數.md",
+    "文獻筆記/交叉驗證與網格搜索.md",
+    "文獻筆記/正規方程法.md",
+    "文獻筆記/正則化.md",
     "永久筆記/機器學習.md",
+    "永久筆記/決策樹.md",
     "永久筆記/窮舉法.md",
     "永久筆記/交叉驗證.md",
     "文獻筆記/KNN常用的距離計算方法.md",
@@ -299,10 +303,6 @@
     "文獻筆記/范數.md",
     "永久筆記/二元交叉商.md",
     "文獻筆記/有無監督學習與三種問題.md",
-    "文獻筆記/成本函數.md",
-    "永久筆記/剪枝.md",
-    "文獻筆記/建模流程.md",
-    "文獻筆記/別對混亂上癮.md",
     "未命名.canvas"
   ]
 }

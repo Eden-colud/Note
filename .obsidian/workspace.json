@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GBDT.md",
+                "file": "文獻筆記/正則化.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GBDT"
+              "title": "正則化"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GBDT.md",
+                "file": "文獻筆記/正則化.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -290,8 +290,8 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "集成學習.md",
     "GBDT.md",
+    "集成學習.md",
     "文獻筆記/梯度下降.md",
     "AdaBoost.md",
     "永久筆記/二元交叉商.md",

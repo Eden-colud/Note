@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "資料與資訊的定義.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "資料與資訊的定義"
             }
           }
         ],
@@ -185,7 +185,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "未命名.md",
+                "file": "資料與資訊的定義.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -278,7 +278,7 @@
   "active": "dcaf1f1827717833",
   "lastOpenFiles": [
     "永久筆記與文獻筆記的差異.md",
-    "未命名.md",
+    "資料與資訊的定義.md",
     "GBDT.md",
     "Gain計算公式.png",
     "永久筆記/決策樹.md",

@@ -18,7 +18,11 @@
 
 Loss展開後轉化成Gain公式。
 
-原Loss->L()
+原Loss+新樹
+->L(y, y_pred=f(x))
+泰勒展開後的近似值
+->L(y, y_pred)+
+
 
 ![[Gain計算公式.png|366]]
 

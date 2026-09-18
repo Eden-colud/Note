@@ -43,7 +43,7 @@ Loss展開後轉化成Gain公式：
 ![[Gain計算公式.png|366]]
 
 注：
-1.上式中的L、R指的就是左右節點，左右節點相加等於score_after(切分後的score)，減號後的就是score_before(切分前的score)，前後相加與γ。
+1.上式中的L、R指的就是左右節點，左右節點相加等於score_after(切分後的score)，減號後的就是score_before(切分前的score)。
 2.修正的節點只有底層的葉節點，中間的內部節點不會參與。
 3.Loss展開後不會直接變Gain，Gain是經過w最佳化的結果。
 

@@ -16,13 +16,15 @@
 ->9.以節點為單位批量修正樣本，然後進行預測
 ->回到2
 
-Loss展開後轉化成Gain公式。
-
+Loss展開後轉化成Gain公式：
+原Loss
+->L(y, y_pred)
 原Loss+新樹
-->L(y, y_pred=f(x))
+->L(y, y_pred+f(x))
 泰勒展開後的近似值
-->L(y, y_pred)+gw+hw
-
+->L(y, y_pred)+gw+hw^2
+ㄐㄧ
+->
 
 ![[Gain計算公式.png|366]]
 

@@ -23,8 +23,10 @@ Loss展開後轉化成Gain公式：
 ->L(y, y_pred+f(x))
 泰勒展開後的近似值
 ->L(y, y_pred)+gw+hw^2
-ㄐㄧ
-->
+提出新樹項
+->gw+hw^2
+節點中所有樣本的g、w合併
+->Gw+Hw^2
 
 ![[Gain計算公式.png|366]]
 

@@ -276,10 +276,10 @@
   },
   "active": "dcaf1f1827717833",
   "lastOpenFiles": [
-    "AdaBoost.md",
-    "GBDT.md",
-    "文獻筆記/正則化.md",
     "集成學習.md",
+    "GBDT.md",
+    "AdaBoost.md",
+    "文獻筆記/正則化.md",
     "資料與資訊的定義.md",
     "永久筆記與文獻筆記的差異.md",
     "Gain計算公式.png",

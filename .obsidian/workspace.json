@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/AdaBoost.md",
+                "file": "永久筆記/GBDT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AdaBoost"
+              "title": "GBDT"
             }
           }
         ],
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/AdaBoost.md",
+                "file": "永久筆記/GBDT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -274,10 +274,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dcaf1f1827717833",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "永久筆記/集成學習.md",
     "永久筆記/AdaBoost.md",
+    "永久筆記/集成學習.md",
     "永久筆記/GBDT.md",
     "永久筆記/有無監督學習的差異.md",
     "永久筆記/決策樹.md",

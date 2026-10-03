@@ -168,7 +168,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#處理器",
+                "query": "單一",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -304,7 +304,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c7fb9ab6cb0c170c",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "計算機組織/多週期實作.md",
     "計算機組織/邏輯設計慣例.md",

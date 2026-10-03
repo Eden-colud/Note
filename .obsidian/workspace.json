@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基礎指令流水線.md",
+                "file": "指令流水線.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "基礎指令流水線"
+              "title": "指令流水線"
             }
           },
           {
@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基礎指令流水線.md",
+                "file": "指令流水線.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "基礎指令流水線"
+              "title": "指令流水線"
             }
           }
         ],
@@ -317,10 +317,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "f69e923d9491e88d",
   "lastOpenFiles": [
     "各類指令的運行.md",
-    "基礎指令流水線.md",
+    "指令流水線.md",
     "計算機組織/算術習題part2.md",
     "計算機組織/4.1~4.5.md",
     "計算機組織/管線化總結.md",

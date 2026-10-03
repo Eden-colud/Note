@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "基礎指令流水線.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "基礎指令流水線"
             }
           }
         ],
@@ -306,7 +306,7 @@
   "active": "426c8b9aefef3f8d",
   "lastOpenFiles": [
     "計算機組織/算術習題part2.md",
-    "未命名.md",
+    "基礎指令流水線.md",
     "計算機組織/4.1~4.5.md",
     "計算機組織/管線化總結.md",
     "計算機組織/控制訊號與元件.md",

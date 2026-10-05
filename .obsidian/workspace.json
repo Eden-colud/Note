@@ -146,9 +146,23 @@
               "icon": "lucide-file",
               "title": "指令流水線"
             }
+          },
+          {
+            "id": "b624114811f2052c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -317,10 +331,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f69e923d9491e88d",
+  "active": "b624114811f2052c",
   "lastOpenFiles": [
-    "各類指令的運行.md",
     "指令流水線.md",
+    "未命名.md",
+    "各類指令的運行.md",
     "計算機組織/算術習題part2.md",
     "計算機組織/4.1~4.5.md",
     "計算機組織/管線化總結.md",
@@ -344,7 +359,6 @@
     "計算機組織/4.21~4.25.md",
     "資料與資訊的定義.md",
     "計算機組織/除法.md",
-    "計算機組織/透過指令實現平行處理 (ILP).md",
     "計算機組織",
     "永久筆記/Gain計算公式.png",
     "未命名.canvas"

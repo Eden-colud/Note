@@ -181,12 +181,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "英文生字註明.md",
+                "file": "未命名.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "英文生字註明"
+              "title": "未命名"
             }
           }
         ],
@@ -359,10 +359,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "9e191c0e12e678b1",
   "lastOpenFiles": [
-    "未命名.md",
     "英文生字註明.md",
+    "未命名.md",
     "資料與資訊的定義.md",
     "控制訊號.md",
     "文獻筆記/指令流水線.md",

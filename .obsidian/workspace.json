@@ -181,12 +181,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "控制訊號.md",
+                "file": "英文生字註明.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "控制訊號"
+              "title": "英文生字註明"
             }
           }
         ],
@@ -361,10 +361,10 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "控制訊號.md",
     "英文生字註明.md",
     "未命名.md",
     "資料與資訊的定義.md",
-    "控制訊號.md",
     "文獻筆記/指令流水線.md",
     "各類指令的運行.md",
     "計算機組織/算術習題part2.md",

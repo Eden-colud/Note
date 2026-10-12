@@ -209,12 +209,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/準確率.md",
+                "file": "文獻筆記/控制訊號.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "準確率"
+              "title": "控制訊號"
             }
           },
           {
@@ -403,6 +403,7 @@
   },
   "active": "231fb3f284729686",
   "lastOpenFiles": [
+    "文獻筆記/準確率.md",
     "遊戲更新週期.md",
     "英文生字註明.md",
     "AI應用分流.md",
@@ -428,7 +429,6 @@
     "計算機組織/乘法.md",
     "計算機組織/指令.md",
     "計算機組織/建立資料路徑.md",
-    "計算機組織/暫存器.md",
     "計算機組織",
     "永久筆記/Gain計算公式.png",
     "未命名.canvas"

@@ -244,9 +244,23 @@
               "icon": "lucide-file",
               "title": "控制訊號"
             }
+          },
+          {
+            "id": "2d596218083acf6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
           }
         ],
-        "currentTab": 16
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -324,7 +338,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/控制訊號.md",
+                "file": "未命名.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -414,8 +428,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "2d596218083acf6d",
   "lastOpenFiles": [
+    "文獻筆記/控制訊號.md",
+    "未命名.md",
     "永久筆記/KNN算法.md",
     "文獻筆記/準確率.md",
     "文獻筆記/范數.md",
@@ -425,7 +441,6 @@
     "永久筆記/多執行緒.md",
     "永久筆記/AI應用分流.md",
     "永久筆記/遊戲更新週期.md",
-    "文獻筆記/控制訊號.md",
     "文獻筆記/資料與資訊的定義.md",
     "各類指令的運行.md",
     "計算機組織/算術習題part2.md",
@@ -441,7 +456,6 @@
     "計算機組織/加法與減法.md",
     "計算機組織/算術習題part1.md",
     "計算機組織/機殼內部.md",
-    "計算機組織/浮點數表示與運算.md",
     "計算機組織",
     "永久筆記/Gain計算公式.png",
     "未命名.canvas"

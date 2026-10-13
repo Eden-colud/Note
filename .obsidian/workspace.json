@@ -251,7 +251,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "對費氏數列的解釋.md",
+                "file": "文獻筆記/對費氏數列的解釋.md",
                 "mode": "source",
                 "source": false
               },
@@ -338,7 +338,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "對費氏數列的解釋.md",
+                "file": "文獻筆記/對費氏數列的解釋.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -428,11 +428,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2d596218083acf6d",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "Pasted image 20261013115429.png",
     "文獻筆記/控制訊號.md",
-    "對費氏數列的解釋.md",
+    "文獻筆記/對費氏數列的解釋.md",
     "永久筆記/KNN算法.md",
     "文獻筆記/準確率.md",
     "文獻筆記/范數.md",

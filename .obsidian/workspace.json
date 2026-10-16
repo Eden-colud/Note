@@ -176,59 +176,15 @@
             }
           },
           {
-            "id": "9e191c0e12e678b1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "文獻筆記/控制訊號.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "控制訊號"
-            }
-          },
-          {
-            "id": "be13cce1a132db12",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/遊戲更新週期.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "遊戲更新週期"
-            }
-          },
-          {
-            "id": "231fb3f284729686",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "永久筆記/AI應用分流.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AI應用分流"
-            }
-          },
-          {
             "id": "819ef64a5004c894",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "英文生字註明.md",
-                "mode": "source",
-                "source": false
+                "file": "永久筆記/Pasted image 20261013115429.png"
               },
-              "icon": "lucide-file",
-              "title": "英文生字註明"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261013115429"
             }
           },
           {
@@ -249,18 +205,16 @@
             "id": "2d596218083acf6d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "文獻筆記/對費氏數列的解釋.md",
-                "mode": "source",
-                "source": false
+                "file": "永久筆記/Pasted image 20261013115429.png"
               },
-              "icon": "lucide-file",
-              "title": "對費氏數列的解釋"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261013115429"
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -338,7 +292,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/對費氏數列的解釋.md",
+                "file": "永久筆記/Pasted image 20261013115429.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -428,20 +382,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "819ef64a5004c894",
   "lastOpenFiles": [
-    "Pasted image 20261013115429.png",
     "文獻筆記/控制訊號.md",
+    "永久筆記/Pasted image 20261013115429.png",
+    "永久筆記/AI應用分流.md",
+    "文獻筆記/指令流水線.md",
+    "永久筆記/遊戲更新週期.md",
     "文獻筆記/對費氏數列的解釋.md",
     "永久筆記/KNN算法.md",
     "文獻筆記/準確率.md",
     "文獻筆記/范數.md",
     "文獻筆記/成本函數.md",
-    "文獻筆記/指令流水線.md",
     "英文生字註明.md",
     "永久筆記/多執行緒.md",
-    "永久筆記/AI應用分流.md",
-    "永久筆記/遊戲更新週期.md",
     "文獻筆記/資料與資訊的定義.md",
     "各類指令的運行.md",
     "計算機組織/算術習題part2.md",

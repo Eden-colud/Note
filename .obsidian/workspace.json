@@ -193,7 +193,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "資料危障.md",
+                "file": "文獻筆記/資料危障.md",
                 "mode": "source",
                 "source": false
               },
@@ -306,7 +306,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "資料危障.md",
+                "file": "文獻筆記/資料危障.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -396,10 +396,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c1cb9ec6ea3a7731",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/資料危障.md",
     "文獻筆記/Pasted image 20261013115429.png",
-    "資料危障.md",
     "文獻筆記/控制訊號.md",
     "永久筆記/AI應用分流.md",
     "文獻筆記/指令流水線.md",

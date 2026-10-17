@@ -233,10 +233,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "文獻筆記/Pasted image 20261013115429.png"
+                "file": "文獻筆記/費氏數列.png"
               },
               "icon": "lucide-image",
-              "title": "Pasted image 20261013115429"
+              "title": "費氏數列"
             }
           }
         ],
@@ -318,7 +318,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/Pasted image 20261013115429.png",
+                "file": "文獻筆記/費氏數列.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -437,7 +437,7 @@
     "文獻筆記/控制危障.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/資料危障.md",
-    "文獻筆記/Pasted image 20261013115429.png",
+    "文獻筆記/費氏數列.png",
     "計算機組織",
     "未命名.canvas"
   ]

@@ -231,14 +231,12 @@
             "id": "f089012576ed05ae",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "永久筆記/KNN算法.md",
-                "mode": "source",
-                "source": false
+                "file": "文獻筆記/Pasted image 20261013115429.png"
               },
-              "icon": "lucide-file",
-              "title": "KNN算法"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261013115429"
             }
           }
         ],
@@ -320,7 +318,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "永久筆記/KNN算法.md",
+                "file": "文獻筆記/Pasted image 20261013115429.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -410,15 +408,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f089012576ed05ae",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "永久筆記/函數圖形的規律.md",
-    "永久筆記/為何不直接刪除雜訊.md",
+    "永久筆記/永久筆記與文獻筆記的差異.md",
     "永久筆記/多執行緒.md",
+    "永久筆記/函數圖形的規律.md",
+    "永久筆記/AI應用分流.md",
+    "永久筆記/機器學習.md",
+    "文獻筆記/特徵工程的意義.md",
+    "永久筆記/為何不直接刪除雜訊.md",
+    "文獻筆記/Gain計算公式.png",
+    "文獻筆記/K值帶來的影響.md",
+    "文獻筆記/KNN算法.md",
     "永久筆記/有無監督學習的差異.md",
     "文獻筆記/邏輯回歸.md",
     "文獻筆記/線性回歸.md",
-    "永久筆記/機器學習.md",
     "文獻筆記/集成學習.md",
     "永久筆記/窮舉法.md",
     "文獻筆記/剪枝.md",
@@ -427,20 +431,14 @@
     "文獻筆記/決策樹.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "永久筆記/交叉驗證.md",
-    "永久筆記/永久筆記與文獻筆記的差異.md",
     "文獻筆記/二元交叉商.md",
     "文獻筆記/AdaBoost.md",
     "文獻筆記/GBDT.md",
-    "永久筆記/AI應用分流.md",
     "文獻筆記/控制危障.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/資料危障.md",
     "文獻筆記/Pasted image 20261013115429.png",
-    "文獻筆記/控制訊號.md",
-    "文獻筆記/指令流水線.md",
-    "永久筆記/遊戲更新週期.md",
     "計算機組織",
-    "永久筆記/Gain計算公式.png",
     "未命名.canvas"
   ]
 }

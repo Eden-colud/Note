@@ -247,12 +247,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/資料危障.md",
+                "file": "文獻筆記/能量與獲利的天秤.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "資料危障"
+              "title": "能量與獲利的天秤"
             }
           }
         ],
@@ -290,7 +290,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#計算機組織",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -314,8 +314,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -335,7 +334,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/資料危障.md",
+                "file": "文獻筆記/能量與獲利的天秤.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -428,8 +427,12 @@
   },
   "active": "6f7baba414acf30a",
   "lastOpenFiles": [
-    "文獻筆記/控制訊號.md",
+    "文獻筆記/矩陣乘法的陷阱.md",
+    "文獻筆記/特徵工程的意義.md",
+    "文獻筆記/特徵的預處理.md",
     "文獻筆記/指令流水線.md",
+    "文獻筆記/資料危障.md",
+    "文獻筆記/控制訊號.md",
     "文獻筆記/范數.md",
     "文獻筆記/KNN常用的距離計算方法.md",
     "numpy常用函數.md",
@@ -453,13 +456,9 @@
     "永久筆記/函數圖形的規律.md",
     "永久筆記/AI應用分流.md",
     "永久筆記/機器學習.md",
-    "文獻筆記/特徵工程的意義.md",
     "永久筆記/為何不直接刪除雜訊.md",
     "文獻筆記/KNN算法.md",
     "永久筆記/有無監督學習的差異.md",
-    "文獻筆記/線性回歸.md",
-    "文獻筆記/集成學習.md",
-    "永久筆記/窮舉法.md",
     "計算機組織",
     "未命名.canvas"
   ]

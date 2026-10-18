@@ -247,12 +247,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/訓練開發集.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "訓練開發集"
+              "title": "欠擬合與過擬合"
             }
           }
         ],
@@ -334,7 +334,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "文獻筆記/訓練開發集.md",
+                "file": "文獻筆記/欠擬合與過擬合.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -427,6 +427,7 @@
   },
   "active": "6f7baba414acf30a",
   "lastOpenFiles": [
+    "文獻筆記/訓練開發集.md",
     "文獻筆記/矩陣乘法的陷阱.md",
     "文獻筆記/能量與獲利的天秤.md",
     "文獻筆記/特徵工程的意義.md",
@@ -458,7 +459,6 @@
     "永久筆記/AI應用分流.md",
     "永久筆記/機器學習.md",
     "永久筆記/為何不直接刪除雜訊.md",
-    "文獻筆記/KNN算法.md",
     "計算機組織",
     "未命名.canvas"
   ]

@@ -409,7 +409,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -426,6 +427,7 @@
   },
   "active": "6f7baba414acf30a",
   "lastOpenFiles": [
+    "Pasted image 20261018155608.png",
     "Pasted image 20261018155529.png",
     "永久筆記/多執行緒.md",
     "未命名.md",

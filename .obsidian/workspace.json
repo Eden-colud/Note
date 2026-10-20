@@ -247,12 +247,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "numpy常用函數.md",
+                "file": "文獻筆記/決策樹.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "numpy常用函數"
+              "title": "決策樹"
             }
           }
         ],
@@ -425,8 +425,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f7baba414acf30a",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "numpy常用函數.md",
     "Pasted image 20261018155608.png",
     "Pasted image 20261018155529.png",
     "文獻筆記/欠擬合與過擬合.md",
@@ -440,7 +441,6 @@
     "文獻筆記/控制訊號.md",
     "文獻筆記/范數.md",
     "文獻筆記/KNN常用的距離計算方法.md",
-    "numpy常用函數.md",
     "Pasted image 20261018160007.png",
     "Pasted image 20261018155945.png",
     "永久筆記/多執行緒.md",

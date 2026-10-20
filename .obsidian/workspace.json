@@ -247,12 +247,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/決策樹.md",
+                "file": "文獻筆記/特徵商.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "決策樹"
+              "title": "特徵商"
             }
           }
         ],
@@ -425,8 +425,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "6f7baba414acf30a",
   "lastOpenFiles": [
+    "文獻筆記/決策樹.md",
     "numpy常用函數.md",
     "Pasted image 20261018155608.png",
     "Pasted image 20261018155529.png",

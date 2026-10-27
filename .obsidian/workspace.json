@@ -345,7 +345,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "快取的定址.md",
+                "file": "文獻筆記/快取的定址.md",
                 "mode": "source",
                 "source": false
               },
@@ -523,10 +523,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "565afe26534f2338",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/隨機記憶體.md",
-    "快取的定址.md",
+    "文獻筆記/快取的定址.md",
     "文獻筆記/快閃記憶體.md",
     "函式備忘/Pandas（資料處理）.md",
     "函式備忘/NumPy（數值計算）.md",

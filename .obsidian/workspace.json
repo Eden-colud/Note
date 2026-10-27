@@ -317,7 +317,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "隨機記憶體.md",
+                "file": "文獻筆記/隨機記憶體.md",
                 "mode": "source",
                 "source": false
               },
@@ -331,12 +331,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "快閃記憶體.md",
+                "file": "文獻筆記/隨機記憶體.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "快閃記憶體"
+              "title": "隨機記憶體"
             }
           }
         ],
@@ -509,10 +509,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a49abe5d104bff89",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "隨機記憶體.md",
-    "快閃記憶體.md",
+    "文獻筆記/快閃記憶體.md",
+    "文獻筆記/隨機記憶體.md",
     "函式備忘/Pandas（資料處理）.md",
     "函式備忘/NumPy（數值計算）.md",
     "文獻筆記/不具代表性的資料.md",

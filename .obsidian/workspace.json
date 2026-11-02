@@ -415,7 +415,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "世界史簡略.md",
+                "file": "文獻筆記/世界史簡略.md",
                 "mode": "source",
                 "source": false
               },
@@ -593,10 +593,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3e2fed375cbdd227",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/歷史的基本定義.md",
-    "世界史簡略.md",
+    "文獻筆記/世界史簡略.md",
     "文獻筆記/資料庫基本概念.md",
     "文獻筆記/主鍵與外鍵.md",
     "文獻筆記/快取的定址.md",

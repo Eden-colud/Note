@@ -472,7 +472,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#資料庫概論",
+                "query": "tag:#歷史學  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -608,7 +608,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5065d697b22115e",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "文獻筆記/主鍵與外鍵.md",
     "未命名.md",

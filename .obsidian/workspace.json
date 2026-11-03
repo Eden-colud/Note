@@ -472,7 +472,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#歷史學  ",
+                "query": "tag:#資料庫概論  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -496,7 +496,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -607,7 +608,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5065d697b22115e",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "文獻筆記/世界史簡略.md",
     "文獻筆記/歷史的基本定義.md",

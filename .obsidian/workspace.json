@@ -443,12 +443,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/學習率.md",
+                "file": "處理特徵厚尾.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "學習率"
+              "title": "處理特徵厚尾"
             }
           }
         ],
@@ -622,6 +622,7 @@
   },
   "active": "eca1974eb1499b30",
   "lastOpenFiles": [
+    "文獻筆記/學習率.md",
     "文獻筆記/梯度下降.md",
     "處理特徵厚尾.md",
     "Pasted image 20261110205816.png",
@@ -649,7 +650,6 @@
     "文獻筆記/Gain計算公式.png",
     "文獻筆記/GBDT.md",
     "文獻筆記/K值帶來的影響.md",
-    "文獻筆記/KNN算法.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",

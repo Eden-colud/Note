@@ -441,14 +441,12 @@
             "id": "eca1974eb1499b30",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "處理特徵厚尾.md",
-                "mode": "source",
-                "source": false
+                "file": "文獻筆記/Pasted image 20261110205816.png"
               },
-              "icon": "lucide-file",
-              "title": "處理特徵厚尾"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261110205816"
             }
           }
         ],
@@ -620,12 +618,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "eca1974eb1499b30",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/處理特徵厚尾.md",
     "文獻筆記/學習率.md",
     "文獻筆記/梯度下降.md",
-    "處理特徵厚尾.md",
-    "Pasted image 20261110205816.png",
+    "文獻筆記/Pasted image 20261110205816.png",
     "文獻筆記/特徵的預處理.md",
     "文獻筆記/建模流程.md",
     "文獻筆記/二元交叉商.md",

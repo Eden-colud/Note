@@ -472,7 +472,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#歷史學  ",
+                "query": "tag:#評估指標",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -496,7 +496,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -606,7 +607,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/有無監督學習與三種問題.md",

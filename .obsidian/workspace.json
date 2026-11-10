@@ -429,12 +429,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "永久筆記/永久筆記與文獻筆記的差異.md",
+                "file": "文獻筆記/KNN算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "永久筆記與文獻筆記的差異"
+              "title": "KNN算法"
             }
           }
         ],
@@ -608,12 +608,13 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/ROC曲線與AUC指標.md",
+    "永久筆記/永久筆記與文獻筆記的差異.md",
     "永久筆記/多執行緒.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/K值帶來的影響.md",
     "文獻筆記/ER-MODEL.md",
     "文獻筆記/KNN常用的距離計算方法.md",
-    "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/Gain計算公式.png",
     "文獻筆記/GBDT.md",
     "文獻筆記/不具代表性的資料.md",
@@ -637,7 +638,6 @@
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/欠擬合與過擬合.md",
     "未命名.md",
-    "文獻筆記/歷史的基本定義.md",
     "Pasted image 20261018155529.png",
     "函式備忘",
     "Pasted image 20261018155608.png",

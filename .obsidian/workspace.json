@@ -510,8 +510,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -621,7 +620,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3b78a1810a0f5c11",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/ER-MODEL.md",
     "永久筆記/機器學習.md",

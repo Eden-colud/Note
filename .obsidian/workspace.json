@@ -429,12 +429,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/正則化.md",
+                "file": "文獻筆記/正規方程法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "正則化"
+              "title": "正規方程法"
             }
           }
         ],
@@ -606,8 +606,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e5065d697b22115e",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/正則化.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",
@@ -629,7 +630,6 @@
     "文獻筆記/混淆矩陣.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/正規方程法.md",
-    "文獻筆記/正則化.md",
     "文獻筆記/欠擬合與過擬合.md",
     "未命名.md",
     "文獻筆記/ER-MODEL.md",

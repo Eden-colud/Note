@@ -436,9 +436,23 @@
               "icon": "lucide-file",
               "title": "特徵的預處理"
             }
+          },
+          {
+            "id": "eca1974eb1499b30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "處理特徵厚尾.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "處理特徵厚尾"
+            }
           }
         ],
-        "currentTab": 30
+        "currentTab": 31
       }
     ],
     "direction": "vertical"
@@ -606,8 +620,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "eca1974eb1499b30",
   "lastOpenFiles": [
+    "文獻筆記/特徵的預處理.md",
+    "處理特徵厚尾.md",
     "文獻筆記/建模流程.md",
     "文獻筆記/二元交叉商.md",
     "文獻筆記/欠擬合與過擬合.md",
@@ -633,8 +649,6 @@
     "文獻筆記/K值帶來的影響.md",
     "文獻筆記/KNN算法.md",
     "文獻筆記/ROC曲線與AUC指標.md",
-    "永久筆記/永久筆記與文獻筆記的差異.md",
-    "永久筆記/多執行緒.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",

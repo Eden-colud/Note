@@ -514,7 +514,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:機器",
+                "query": "tag:#機器學習  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -538,8 +538,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -649,8 +648,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3b78a1810a0f5c11",
+  "active": "8842cc49472e0bd7",
   "lastOpenFiles": [
+    "文獻筆記/二元交叉商.md",
+    "文獻筆記/剪枝.md",
+    "文獻筆記/正則化.md",
+    "永久筆記/機器學習.md",
     "文獻筆記/特徵區間化.md",
     "文獻筆記/徑向基底函數.md",
     "文獻筆記/特徵厚尾.png",
@@ -658,8 +661,6 @@
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/學習率.md",
     "未命名.md",
-    "永久筆記/機器學習.md",
-    "文獻筆記/二元交叉商.md",
     "函式備忘/機器學習常用組合.md",
     "函式備忘/Matplotlib（資料視覺化）.md",
     "文獻筆記/ER-MODEL.md",
@@ -675,7 +676,6 @@
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/不具代表性的資料.md",
     "文獻筆記/錢與時間：誰才是籌碼.md",
-    "文獻筆記/正則化.md",
     "文獻筆記/世界史簡略.md",
     "文獻筆記/梯度下降.md",
     "永久筆記.7z",

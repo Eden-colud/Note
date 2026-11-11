@@ -469,14 +469,12 @@
             "id": "8842cc49472e0bd7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "文獻筆記/特徵轉換.md",
-                "mode": "source",
-                "source": false
+                "file": "文獻筆記/Pasted image 20261110205816.png"
               },
-              "icon": "lucide-file",
-              "title": "特徵轉換"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261110205816"
             }
           }
         ],
@@ -514,7 +512,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#機器學習",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -648,10 +646,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8842cc49472e0bd7",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "未命名.md",
+    "文獻筆記/學習率.md",
     "文獻筆記/特徵轉換.md",
+    "未命名.md",
     "徑向基底函數.md",
     "特徵區間化.md",
     "永久筆記/機器學習.md",
@@ -675,7 +674,6 @@
     "文獻筆記/正則化.md",
     "文獻筆記/世界史簡略.md",
     "文獻筆記/Pasted image 20261110205816.png",
-    "文獻筆記/學習率.md",
     "文獻筆記/梯度下降.md",
     "文獻筆記/特徵的預處理.md",
     "永久筆記.7z",

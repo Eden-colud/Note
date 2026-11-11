@@ -538,7 +538,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -648,7 +649,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8842cc49472e0bd7",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
     "特徵區間化.md",
     "徑向基底函數.md",

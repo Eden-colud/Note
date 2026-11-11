@@ -469,14 +469,12 @@
             "id": "8842cc49472e0bd7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "文獻筆記/特徵轉換.md",
-                "mode": "source",
-                "source": false
+                "file": "文獻筆記/特徵厚尾.png"
               },
-              "icon": "lucide-file",
-              "title": "特徵轉換"
+              "icon": "lucide-image",
+              "title": "特徵厚尾"
             }
           }
         ],
@@ -650,13 +648,13 @@
   },
   "active": "7071cdc60f554500",
   "lastOpenFiles": [
+    "文獻筆記/特徵轉換.md",
+    "徑向基底函數.md",
+    "特徵區間化.md",
     "文獻筆記/別對混亂上癮.md",
     "文獻筆記/特徵厚尾.png",
     "文獻筆記/學習率.md",
-    "文獻筆記/特徵轉換.md",
     "未命名.md",
-    "徑向基底函數.md",
-    "特徵區間化.md",
     "永久筆記/機器學習.md",
     "文獻筆記/二元交叉商.md",
     "函式備忘/機器學習常用組合.md",

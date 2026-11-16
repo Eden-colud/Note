@@ -562,8 +562,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -673,10 +672,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "afb280932c5361ef",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "永久筆記/機器學習.md",
     "文獻筆記/混淆矩陣.md",
+    "未命名.md",
+    "永久筆記/機器學習.md",
     "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/集成學習.md",
     "文獻筆記/GBDT.md",
@@ -702,7 +702,6 @@
     "文獻筆記/成本函數.md",
     "文獻筆記/有無監督學習與三種問題.md",
     "文獻筆記/交叉驗證與網格搜索.md",
-    "文獻筆記/欠擬合與過擬合.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",

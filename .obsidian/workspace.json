@@ -485,12 +485,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/ROC曲線與AUC指標.md",
+                "file": "文獻筆記/混淆矩陣.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "ROC曲線與AUC指標"
+              "title": "混淆矩陣"
             }
           }
         ],
@@ -665,6 +675,7 @@
   },
   "active": "afb280932c5361ef",
   "lastOpenFiles": [
+    "文獻筆記/ROC曲線與AUC指標.md",
     "文獻筆記/集成學習.md",
     "文獻筆記/GBDT.md",
     "文獻筆記/AdaBoost.md",
@@ -692,7 +703,6 @@
     "文獻筆記/交叉驗證與網格搜索.md",
     "文獻筆記/欠擬合與過擬合.md",
     "文獻筆記/不具代表性的資料.md",
-    "文獻筆記/錢與時間：誰才是籌碼.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",

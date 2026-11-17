@@ -485,7 +485,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "函式備忘/NumPy（數值計算）.md",
+                "file": "永久筆記/機器學習.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -500,7 +500,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "NumPy（數值計算）"
+              "title": "機器學習"
             }
           }
         ],
@@ -672,8 +672,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "afb280932c5361ef",
   "lastOpenFiles": [
+    "函式備忘/NumPy（數值計算）.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "永久筆記/機器學習.md",
     "文獻筆記/混淆矩陣.md",
@@ -701,7 +702,6 @@
     "文獻筆記/快閃記憶體.md",
     "文獻筆記/快取的定址.md",
     "文獻筆記/成本函數.md",
-    "文獻筆記/有無監督學習與三種問題.md",
     "永久筆記.7z",
     "文獻筆記.7z",
     "文獻筆記.7z.tmp",

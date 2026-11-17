@@ -509,12 +509,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "網格搜索與隨機搜索.md",
+                "file": "不平衡資料帶來的侷限性.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "網格搜索與隨機搜索"
+              "title": "不平衡資料帶來的侷限性"
             }
           }
         ],
@@ -688,7 +688,7 @@
   },
   "active": "46ea8c70b260c712",
   "lastOpenFiles": [
-    "網格搜索與隨機搜索.md",
+    "不平衡資料帶來的侷限性.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "永久筆記/機器學習.md",
     "函式備忘/NumPy（數值計算）.md",

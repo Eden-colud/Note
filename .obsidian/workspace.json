@@ -485,7 +485,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "文獻筆記/交叉驗證與網格搜索.md",
+                "file": "文獻筆記/快取的定址.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -500,7 +500,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "交叉驗證與網格搜索"
+              "title": "快取的定址"
             }
           }
         ],
@@ -538,7 +538,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#機器學習",
+                "query": "tag:#計算機組織  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -562,7 +562,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -672,10 +673,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7071cdc60f554500",
+  "active": "afb280932c5361ef",
   "lastOpenFiles": [
-    "不平衡資料帶來的侷限性.md",
+    "文獻筆記/快閃記憶體.md",
+    "文獻筆記/快取的定址.md",
     "文獻筆記/交叉驗證與網格搜索.md",
+    "不平衡資料帶來的侷限性.md",
     "永久筆記/機器學習.md",
     "函式備忘/NumPy（數值計算）.md",
     "文獻筆記/混淆矩陣.md",
@@ -699,8 +702,6 @@
     "文獻筆記/ER-MODEL.md",
     "文獻筆記/Gain計算公式.png",
     "文獻筆記/決策樹.md",
-    "文獻筆記/快閃記憶體.md",
-    "文獻筆記/快取的定址.md",
     "文獻筆記/成本函數.md",
     "永久筆記.7z",
     "文獻筆記.7z",

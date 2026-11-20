@@ -537,7 +537,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "計算機組織.md",
+                "file": "永久筆記/計算機組織.md",
                 "mode": "source",
                 "source": false
               },
@@ -604,7 +604,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -714,17 +715,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ab1e33b8b81711d",
+  "active": "3b78a1810a0f5c11",
   "lastOpenFiles": [
+    "永久筆記/機器學習.md",
+    "永久筆記/計算機組織.md",
     "文獻筆記/快取的定址.md",
-    "計算機組織.md",
     "文獻筆記/隨機記憶體.md",
     "永久筆記/快取區塊過大帶來的損失.md",
     "文獻筆記/指令記憶體快取錯失.md",
     "文獻筆記/快閃記憶體.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "不平衡資料帶來的侷限性.md",
-    "永久筆記/機器學習.md",
     "函式備忘/NumPy（數值計算）.md",
     "文獻筆記/混淆矩陣.md",
     "文獻筆記/ROC曲線與AUC指標.md",

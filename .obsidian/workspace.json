@@ -509,12 +509,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "快取區塊過大帶來的損失.md",
+                "file": "文獻筆記/快取的定址.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "快取區塊過大帶來的損失"
+              "title": "快取的定址"
             }
           }
         ],
@@ -576,7 +576,8 @@
               "title": "書籤"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -688,8 +689,8 @@
   },
   "active": "58e04960e590ad8f",
   "lastOpenFiles": [
+    "永久筆記/快取區塊過大帶來的損失.md",
     "文獻筆記/快取的定址.md",
-    "快取區塊過大帶來的損失.md",
     "文獻筆記/快閃記憶體.md",
     "文獻筆記/交叉驗證與網格搜索.md",
     "不平衡資料帶來的侷限性.md",

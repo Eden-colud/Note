@@ -566,7 +566,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#計算機組織  ",
+                "query": "tag:#計算機組織",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,

@@ -523,7 +523,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "指令記憶體快取錯失.md",
+                "file": "文獻筆記/指令記憶體快取錯失.md",
                 "mode": "source",
                 "source": false
               },
@@ -700,10 +700,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6310764b5e8bce27",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/快取的定址.md",
-    "指令記憶體快取錯失.md",
+    "文獻筆記/指令記憶體快取錯失.md",
     "文獻筆記/隨機記憶體.md",
     "永久筆記/快取區塊過大帶來的損失.md",
     "文獻筆記/快閃記憶體.md",

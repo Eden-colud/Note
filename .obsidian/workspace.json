@@ -576,8 +576,7 @@
               "title": "書籤"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -687,7 +686,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "58e04960e590ad8f",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "文獻筆記/隨機記憶體.md",
     "文獻筆記/快取的定址.md",

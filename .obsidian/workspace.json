@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "寫入法.md",
+                "file": "文獻筆記/快取寫入.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "寫入法"
+              "title": "快取寫入"
             }
           }
         ],
@@ -200,9 +200,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "01ee18cd800628d0",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
-    "寫入法.md",
+    "文獻筆記/快取寫入.md",
     "永久筆記/機器學習.md",
     "文獻筆記/能量與獲利的天秤.md",
     "文獻筆記/欠擬合與過擬合.md",

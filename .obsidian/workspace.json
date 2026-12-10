@@ -65,7 +65,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "git.md",
+                "file": "永久筆記/git.md",
                 "mode": "source",
                 "source": false
               },
@@ -242,10 +242,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2c0d0c0475f50103",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "加權與目標函數的碰撞.md",
-    "git.md",
+    "永久筆記/git.md",
     "英文練習重點.md",
     "Pasted image 20261208214214.png",
     "Pasted image 20261208214010.png",

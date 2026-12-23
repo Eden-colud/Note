@@ -79,7 +79,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ISA小記.md",
+                "file": "文獻筆記/ISA小記.md",
                 "mode": "source",
                 "source": false
               },
@@ -256,10 +256,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "51e3ec4dcaa809b6",
+  "active": "7071cdc60f554500",
   "lastOpenFiles": [
     "永久筆記/git.md",
-    "ISA小記.md",
+    "文獻筆記/ISA小記.md",
     "加權與目標函數的碰撞.md",
     "英文練習重點.md",
     "Pasted image 20261208214214.png",

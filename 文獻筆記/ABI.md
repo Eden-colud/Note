@@ -13,4 +13,4 @@ ABI規定了從高階語言編碼至機器碼的一系列規則，如下：
 |Object File Format|物件檔的格式與相關資訊|
 |System Call Interface|程式如何向作業系統請求服務|
 
-[[ISA小記]]
+[[ISA]]
